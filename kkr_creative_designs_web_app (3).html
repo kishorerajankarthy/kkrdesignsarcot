@@ -1,0 +1,1987 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KKR Designs | Complete Creative Design Solutions</title>
+    <!-- Google Fonts: Inter & Syne for creative bold headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            deep: '#020C0E',       /* Sophisticated ultra-dark petrol background */
+                            teal: '#052228',       /* Deep petrol teal panels */
+                            tealLight: '#0A3943',  /* Medium accent teal */
+                            gold: '#EAB308',       /* Radiant golden yellow */
+                            goldHover: '#CA8A04',  /* Deep rich gold */
+                            fuchsia: '#14B8A6',    /* Bright teal/cyan secondary */
+                            dark: '#03171B',       /* Rich layout cards */
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Syne', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Smooth transitions & custom glowing components */
+        .glassmorphism {
+            background: rgba(3, 23, 27, 0.75);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(234, 179, 8, 0.4);
+        }
+        .teal-glow {
+            text-shadow: 0 0 15px rgba(20, 184, 166, 0.4);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #020C0E;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0A3943;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #EAB308;
+        }
+
+        /* Tech digital background pattern */
+        .grid-pattern {
+            background-size: 60px 60px;
+            background-image: 
+                linear-gradient(to right, rgba(20, 184, 166, 0.015) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(20, 184, 166, 0.015) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="bg-brand-deep text-slate-100 font-sans overflow-x-hidden relative">
+
+    <!-- Interactive Canvas & CSS Background Grid Animations (Dynamic Tech Theme) -->
+    <canvas id="techCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-80"></canvas>
+    <div class="fixed inset-0 w-full h-full pointer-events-none z-0 grid-pattern"></div>
+
+    <!-- Ambient glowing brand backgrounds -->
+    <div class="absolute top-0 left-1/4 w-96 h-96 bg-brand-teal/20 rounded-full blur-[120px] pointer-events-none z-0"></div>
+    <div class="absolute top-1/3 right-1/4 w-[500px] h-[500px] bg-brand-fuchsia/5 rounded-full blur-[150px] pointer-events-none z-0"></div>
+    <div class="absolute bottom-1/4 left-10 w-80 h-80 bg-brand-gold/5 rounded-full blur-[100px] pointer-events-none z-0"></div>
+
+    <!-- Promo Flash Banner -->
+    <div class="bg-gradient-to-r from-brand-gold via-yellow-500 to-amber-600 text-brand-deep text-center py-2.5 px-4 text-xs font-bold tracking-wider relative z-50 flex flex-wrap items-center justify-center gap-2 shadow-md">
+        <span class="bg-brand-deep text-brand-gold text-[9px] px-2 py-0.5 rounded-full animate-pulse uppercase">Special Flash Offer</span>
+        <span>Premium Designs & AI Video Starting At Just <span class="underline font-extrabold text-sm">₹199</span> (Slashed from ₹500)!</span>
+        <a href="https://maps.app.goo.gl/aiandujxbwDMgwrt6" target="_blank" class="bg-brand-deep text-brand-gold hover:text-white px-2 py-0.5 rounded text-[10px] flex items-center gap-1 transition-all">
+            <i class="fa-solid fa-location-dot"></i> GMB Location Map
+        </a>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 w-full z-50 transition-all duration-300 glassmorphism shadow-lg" id="mainHeader">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- KKR Designs Official Logo Image Integration -->
+            <a href="#" class="flex items-center gap-3.5 group">
+                <div class="relative w-12 h-12 rounded-xl bg-white flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform overflow-hidden border border-white/10">
+                    <!-- High Quality Uploaded Logo Image -->
+                    <img src="485045938_1689044288353961_4991300881309680567_n.jpg" alt="KKR Designs Official Logo" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/100/ffffff/000000?text=KKR'">
+                    <div class="absolute inset-0 rounded-xl border border-brand-gold/20 pointer-events-none animate-pulse"></div>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-display font-extrabold text-xl leading-tight tracking-wide bg-gradient-to-r from-white via-slate-100 to-brand-gold bg-clip-text text-transparent">
+                        KKR DESIGNS
+                    </span>
+                    <span class="text-[10px] text-brand-gold tracking-[0.3em] uppercase font-bold">Creative • Modern</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden lg:flex items-center gap-8">
+                <a href="#services" class="text-xs font-semibold uppercase tracking-wider text-slate-300 hover:text-brand-gold transition-colors duration-200">Services</a>
+                <a href="#customizer" class="text-xs font-semibold uppercase tracking-wider text-slate-300 hover:text-brand-gold transition-colors duration-200">Interactive Sandbox</a>
+                <a href="#estimator" class="text-xs font-semibold uppercase tracking-wider text-slate-300 hover:text-brand-gold transition-colors duration-200">Price Calculator</a>
+                <a href="#portfolio" class="text-xs font-semibold uppercase tracking-wider text-slate-300 hover:text-brand-gold transition-colors duration-200">Our Works</a>
+                <a href="#process" class="text-xs font-semibold uppercase tracking-wider text-slate-300 hover:text-brand-gold transition-colors duration-200">Design Flow</a>
+                <a href="#testimonials" class="text-xs font-semibold uppercase tracking-wider text-slate-300 hover:text-brand-gold transition-colors duration-200">Client Reviews</a>
+            </nav>
+
+            <!-- Actions & Contact Hotlinks (Including Direct Verified Google Link) -->
+            <div class="hidden md:flex items-center gap-4">
+                <a href="https://maps.app.goo.gl/aiandujxbwDMgwrt6" target="_blank" class="flex items-center gap-1.5 text-xs text-brand-gold hover:text-white font-bold bg-brand-teal/40 px-3.5 py-2 rounded-xl border border-brand-gold/30 hover:bg-brand-teal transition-all">
+                    <i class="fa-brands fa-google text-slate-100"></i>
+                    <span>Arcot, TN GMB Map</span>
+                    <span class="text-[9px] text-emerald-400">5.0 ★</span>
+                </a>
+                <a href="https://wa.me/917397559177" target="_blank" class="flex items-center gap-1 text-sm text-brand-gold hover:text-white font-semibold transition-colors">
+                    <i class="fa-brands fa-whatsapp text-lg text-emerald-500"></i>
+                    <span>+91 73975 59177</span>
+                </a>
+                <a href="#contact" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-brand-gold to-yellow-500 text-xs font-bold uppercase tracking-wider text-brand-deep hover:scale-105 transition-all shadow-lg shadow-brand-gold/20">
+                    Get Proposal
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="lg:hidden flex flex-col justify-center items-center w-10 h-10 text-slate-200 focus:outline-none" id="mobileMenuBtn" aria-label="Toggle Menu">
+                <span class="w-6 h-0.5 bg-current rounded-full transition-all duration-300 mb-1.5" id="navBar1"></span>
+                <span class="w-6 h-0.5 bg-current rounded-full transition-all duration-300 mb-1.5" id="navBar2"></span>
+                <span class="w-6 h-0.5 bg-current rounded-full transition-all duration-300" id="navBar3"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer Navigation Overlay -->
+        <div class="hidden lg:hidden fixed inset-0 top-32 bg-brand-deep/98 backdrop-blur-lg z-40 flex flex-col px-6 py-8 gap-6 border-t border-white/5 transition-transform duration-300" id="mobileMenuDrawer">
+            <a href="#services" class="mobile-nav-link text-lg font-bold text-slate-200 hover:text-brand-gold">Services</a>
+            <a href="#customizer" class="mobile-nav-link text-lg font-bold text-slate-200 hover:text-brand-gold">Interactive Sandbox</a>
+            <a href="#estimator" class="mobile-nav-link text-lg font-bold text-slate-200 hover:text-brand-gold">Price Calculator</a>
+            <a href="#portfolio" class="mobile-nav-link text-lg font-bold text-slate-200 hover:text-brand-gold">Our Works</a>
+            <a href="#process" class="mobile-nav-link text-lg font-bold text-slate-200 hover:text-brand-gold">Design Flow</a>
+            <a href="#testimonials" class="mobile-nav-link text-lg font-bold text-slate-200 hover:text-brand-gold">Client Reviews</a>
+            <a href="#contact" class="mobile-nav-link text-lg font-bold text-brand-gold">Contact Us</a>
+            <hr class="border-white/10 my-2">
+            <div class="flex flex-col gap-4">
+                <a href="https://maps.app.goo.gl/aiandujxbwDMgwrt6" target="_blank" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-brand-dark border border-brand-gold/30 text-brand-gold font-bold text-sm">
+                    <i class="fa-brands fa-google"></i>
+                    <span>Verify Location GMB Map</span>
+                </a>
+                <a href="https://wa.me/917397559177" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-emerald-600/20 text-white font-bold text-sm border border-emerald-500/30">
+                    <i class="fa-brands fa-whatsapp text-lg text-emerald-400"></i>
+                    <span>WhatsApp Support</span>
+                </a>
+                <a href="#contact" class="w-full text-center py-3.5 rounded-xl bg-brand-gold font-bold text-brand-deep text-sm uppercase tracking-wider shadow-lg">
+                    Start Project (₹199 Onwards)
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left Info Block -->
+            <div class="lg:col-span-7 flex flex-col space-y-6 text-center lg:text-left relative z-10">
+                <!-- Promo badge with original styling elements -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-teal/80 border border-brand-gold/30 w-fit mx-auto lg:mx-0 shadow-lg">
+                    <span class="w-2.5 h-2.5 rounded-full bg-brand-gold animate-pulse"></span>
+                    <span class="text-xs font-bold tracking-wider text-brand-gold uppercase">YOUR BRAND, OUR CREATION</span>
+                </div>
+
+                <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl xl:text-7xl leading-tight tracking-tight text-white">
+                    Let's <span class="bg-gradient-to-r from-brand-gold via-yellow-400 to-amber-500 bg-clip-text text-transparent">Design</span> Your Success.
+                </h1>
+
+                <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
+                    KKR Designs provides professional, modern, and elite creative solutions in Arcot, Tamil Nadu. We specialize in Logo Design, Premium Visiting Cards, Pamphlets, Posters, and brand new **AI Poster & Video Ad Concepts**.
+                </p>
+
+                <!-- Pricing Callout Banner mimicking the image promo -->
+                <div class="p-6 rounded-2xl bg-gradient-to-r from-brand-teal to-brand-dark border border-brand-gold/30 relative overflow-hidden shadow-2xl max-w-lg mx-auto lg:mx-0">
+                    <div class="absolute -right-6 -bottom-6 w-24 h-24 bg-brand-gold/10 rounded-full blur-2xl"></div>
+                    <div class="flex items-center justify-between gap-4">
+                        <div class="text-left space-y-1">
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-brand-gold bg-brand-gold/10 px-2 py-0.5 rounded">Limited Time Offer!</span>
+                            <h3 class="font-display font-black text-2xl text-white">Special Promo Pack</h3>
+                            <p class="text-xs text-slate-400">Complete vector & video layouts optimized for growth</p>
+                        </div>
+                        <div class="text-right flex items-center gap-2">
+                            <div class="text-xs line-through text-slate-400 font-bold">₹500</div>
+                            <div class="text-3xl font-display font-black text-brand-gold bg-brand-deep border border-brand-gold/20 px-3 py-1.5 rounded-xl shadow-inner text-glow">₹199</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trust Badges directly matching image -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 py-4 max-w-2xl mx-auto lg:mx-0">
+                    <div class="bg-brand-teal/40 p-3 rounded-xl border border-white/5 text-center sm:text-left">
+                        <i class="fa-solid fa-gift text-brand-gold text-lg mb-1"></i>
+                        <p class="text-xs font-bold text-slate-200 leading-tight">Combo Packages</p>
+                        <p class="text-[10px] text-slate-400">All-in-one values</p>
+                    </div>
+                    <div class="bg-brand-teal/40 p-3 rounded-xl border border-white/5 text-center sm:text-left">
+                        <i class="fa-solid fa-lightbulb text-brand-gold text-lg mb-1"></i>
+                        <p class="text-xs font-bold text-slate-200 leading-tight">AI & Video layouts</p>
+                        <p class="text-[10px] text-slate-400">Retouched graphics</p>
+                    </div>
+                    <div class="bg-brand-teal/40 p-3 rounded-xl border border-white/5 text-center sm:text-left">
+                        <i class="fa-solid fa-truck-fast text-brand-gold text-lg mb-1"></i>
+                        <p class="text-xs font-bold text-slate-200 leading-tight">Fast Delivery</p>
+                        <p class="text-[10px] text-slate-400">24-hour turnaround</p>
+                    </div>
+                    <div class="bg-brand-teal/40 p-3 rounded-xl border border-white/5 text-center sm:text-left">
+                        <i class="fa-solid fa-award text-brand-gold text-lg mb-1"></i>
+                        <p class="text-xs font-bold text-slate-200 leading-tight">Elite Quality</p>
+                        <p class="text-[10px] text-slate-400">300 DPI high res</p>
+                    </div>
+                </div>
+
+                <!-- CTAs -->
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                    <a href="https://wa.me/917397559177?text=Hi%20KKR%20Designs,%20I%20want%20to%20inquire%20about%20the%20special%20%E2%82%B9199%20design%20offer!" target="_blank" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-brand-gold to-yellow-500 font-bold text-brand-deep shadow-xl shadow-brand-gold/15 hover:scale-105 transition-all flex items-center justify-center gap-3">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Send WhatsApp Inquiry
+                    </a>
+                    <a href="#customizer" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-brand-teal/80 hover:bg-brand-teal border border-white/10 font-bold text-slate-200 transition-all hover:border-brand-gold flex items-center justify-center gap-2">
+                        <span>Interactive Sandbox</span>
+                        <i class="fa-solid fa-wand-magic-sparkles text-brand-gold"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Visual Component with Real Main Flyer 1000200406.png -->
+            <div class="lg:col-span-5 relative w-full flex justify-center items-center relative z-10">
+                <div class="relative w-full max-w-[440px] rounded-3xl bg-gradient-to-br from-brand-teal to-brand-deep border border-brand-gold/30 p-2.5 overflow-hidden shadow-2xl group">
+                    <div class="absolute -right-10 -bottom-10 w-48 h-48 bg-brand-tealLight/40 rounded-full blur-3xl"></div>
+                    <div class="absolute -left-10 -top-10 w-48 h-48 bg-brand-gold/10 rounded-full blur-3xl"></div>
+                    
+                    <!-- Glow Outline -->
+                    <div class="absolute inset-0 rounded-3xl border border-brand-gold/20 group-hover:border-brand-gold/50 transition-colors pointer-events-none"></div>
+
+                    <!-- Flyer Image with Zoom on Hover -->
+                    <div class="relative z-10 w-full overflow-hidden rounded-2xl bg-brand-deep">
+                        <img src="1000200406.png" alt="KKR Creative Designs All Design Services Flyer" class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=KKR+Designs+Promo+Flyer'">
+                        <!-- Interactive Corner Badge -->
+                        <div class="absolute bottom-4 left-4 right-4 bg-brand-deep/90 backdrop-blur-sm border border-white/10 rounded-xl p-3 flex justify-between items-center">
+                            <div>
+                                <h4 class="text-xs font-bold text-white uppercase">KKR Main Flyer</h4>
+                                <p class="text-[9px] text-brand-gold uppercase tracking-wider font-semibold">Complete Creative Solutions</p>
+                            </div>
+                            <button onclick="openModal('All Services Overview', 'catalog', 'Our complete corporate design catalog detailing high-fidelity logo designs, corporate visiting cards, pamphlets, and social banners starting at ₹199.', '1000200406.png')" class="text-[10px] font-bold text-brand-deep bg-brand-gold hover:bg-white px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1">
+                                <i class="fa-solid fa-expand"></i> View Flyer
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Interactive Client Customizer Sandbox -->
+    <section id="customizer" class="py-20 bg-brand-dark/40 relative border-y border-white/5 px-4 sm:px-6 lg:px-8 z-10">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center space-y-4 mb-12">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold bg-brand-gold/10 px-3.5 py-1.5 rounded-full">Interactive Designer sandbox</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">Live Design Sandbox</h2>
+                <p class="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto">
+                    Designers usually make you wait days. Create an instant live visualization of your custom corporate visiting card using our interactive engine!
+                </p>
+            </div>
+
+            <!-- Customizer Workbench Container -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Controller Panel (Inputs) -->
+                <div class="lg:col-span-5 bg-brand-dark border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 relative z-20">
+                    <h3 class="text-base font-bold text-slate-100 pb-3 border-b border-white/5 flex items-center gap-2">
+                        <i class="fa-solid fa-sliders text-brand-gold"></i>
+                        <span>Design Controls</span>
+                    </h3>
+
+                    <!-- Company Name -->
+                    <div class="space-y-2">
+                        <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider">Business / Event Name</label>
+                        <input type="text" id="custName" value="Vanguard Enterprises" class="w-full bg-brand-deep border border-white/10 rounded-xl px-4 py-3 text-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-gold transition-all" maxlength="28">
+                    </div>
+
+                    <!-- Tagline/Slogan -->
+                    <div class="space-y-2">
+                        <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider">Slogan / Sub-heading</label>
+                        <input type="text" id="custTagline" value="A Modern Standard of Innovation" class="w-full bg-brand-deep border border-white/10 rounded-xl px-4 py-3 text-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-gold transition-all" maxlength="40">
+                    </div>
+
+                    <!-- Contact Details -->
+                    <div class="space-y-2">
+                        <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider">Contact Details on Card</label>
+                        <input type="text" id="custContact" value="hello@vanguard.com • +91 73975 59177" class="w-full bg-brand-deep border border-white/10 rounded-xl px-4 py-3 text-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-gold transition-all" maxlength="50">
+                    </div>
+
+                    <!-- Color Themes matching KKR standard design palettes -->
+                    <div class="space-y-2">
+                        <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider">Select Brand Palette</label>
+                        <div class="grid grid-cols-2 gap-2" id="custColorContainer">
+                            <button onclick="setTheme('petrol')" class="theme-btn p-3 rounded-xl border border-brand-gold bg-brand-teal/20 flex items-center justify-between text-left text-xs text-white">
+                                <span>KKR Petrol Teal</span>
+                                <span class="flex gap-1"><span class="w-2.5 h-2.5 rounded-full bg-brand-teal"></span><span class="w-2.5 h-2.5 rounded-full bg-brand-gold"></span></span>
+                            </button>
+                            <button onclick="setTheme('royal')" class="theme-btn p-3 rounded-xl border border-white/5 bg-slate-950/40 flex items-center justify-between text-left text-xs text-slate-300 hover:border-white/25">
+                                <span>Royal Navy</span>
+                                <span class="flex gap-1"><span class="w-2.5 h-2.5 rounded-full bg-slate-900"></span><span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span></span>
+                            </button>
+                            <button onclick="setTheme('neon')" class="theme-btn p-3 rounded-xl border border-white/5 bg-slate-950/40 flex items-center justify-between text-left text-xs text-slate-300 hover:border-white/25">
+                                <span>Cyan Matrix</span>
+                                <span class="flex gap-1"><span class="w-2.5 h-2.5 rounded-full bg-teal-950"></span><span class="w-2.5 h-2.5 rounded-full bg-cyan-400"></span></span>
+                            </button>
+                            <button onclick="setTheme('premium')" class="theme-btn p-3 rounded-xl border border-white/5 bg-slate-950/40 flex items-center justify-between text-left text-xs text-slate-300 hover:border-white/25">
+                                <span>Signature Dark</span>
+                                <span class="flex gap-1"><span class="w-2.5 h-2.5 rounded-full bg-neutral-900"></span><span class="w-2.5 h-2.5 rounded-full bg-white"></span></span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Icon Selector representing focal symbols -->
+                    <div class="space-y-2">
+                        <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider">Card Focal Symbol</label>
+                        <div class="flex gap-2">
+                            <button onclick="setSandboxIcon('award')" class="icon-btn flex-1 py-3 rounded-xl border border-brand-gold bg-brand-teal/20 text-slate-200 hover:text-white text-base"><i class="fa-solid fa-award"></i></button>
+                            <button onclick="setSandboxIcon('bolt')" class="icon-btn flex-1 py-3 rounded-xl border border-white/5 bg-slate-950/40 text-slate-300 hover:border-white/25 text-base"><i class="fa-solid fa-bolt"></i></button>
+                            <button onclick="setSandboxIcon('rocket')" class="icon-btn flex-1 py-3 rounded-xl border border-white/5 bg-slate-950/40 text-slate-300 hover:border-white/25 text-base"><i class="fa-solid fa-rocket"></i></button>
+                            <button onclick="setSandboxIcon('gem')" class="icon-btn flex-1 py-3 rounded-xl border border-white/5 bg-slate-950/40 text-slate-300 hover:border-white/25 text-base"><i class="fa-solid fa-gem"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- CTA Button inside panel -->
+                    <button onclick="requestThisDesign()" class="w-full py-4 rounded-xl bg-gradient-to-r from-brand-gold to-yellow-500 text-sm font-bold text-brand-deep shadow-lg hover:scale-102 transition-all flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-arrow-right"></i> Lock This Brand Concept
+                    </button>
+                </div>
+
+                <!-- Preview Board (Live Output) -->
+                <div class="lg:col-span-7 flex flex-col space-y-6 relative z-10">
+                    <div class="bg-brand-deep/80 rounded-2xl border border-white/10 p-4 sm:p-6 shadow-inner backdrop-blur-sm relative flex flex-col justify-center items-center min-h-[400px]">
+                        
+                        <div class="absolute top-4 left-4 right-4 flex justify-between items-center text-xs text-slate-400">
+                            <span><i class="fa-regular fa-eye mr-1 text-brand-gold"></i> Live Responsive Concept Preview</span>
+                            <span id="dimensionLabel" class="bg-brand-gold/10 px-2 py-0.5 rounded text-[10px] text-brand-gold uppercase tracking-wider">Visiting Card Aspect</span>
+                        </div>
+
+                        <!-- Card Mock container (Toggled styles by dynamic js) -->
+                        <div id="designCard" class="w-full max-w-[450px] aspect-[1.75/1] rounded-2xl shadow-2xl p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden transition-all duration-300 bg-gradient-to-br from-brand-teal to-[#01090a] border border-brand-gold/30">
+                            
+                            <div class="absolute -right-12 -bottom-12 w-32 h-32 bg-brand-gold/10 rounded-full blur-2xl" id="cardBlurAccent1"></div>
+                            <div class="absolute -left-12 -top-12 w-32 h-32 bg-brand-tealLight/20 rounded-full blur-2xl" id="cardBlurAccent2"></div>
+                            
+                            <!-- Card Header -->
+                            <div class="flex justify-between items-start relative z-10">
+                                <div class="flex items-center gap-2.5">
+                                    <div class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center border border-white/10 text-brand-gold text-lg transition-transform" id="cardLogoBox">
+                                        <i class="fa-solid fa-award" id="cardLogoIcon"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-display font-extrabold text-sm sm:text-base tracking-wide text-white uppercase leading-none" id="cardTitle">Vanguard Enterprises</h4>
+                                        <span class="text-[9px] text-brand-gold uppercase tracking-widest font-semibold block mt-1" id="cardTagline">A Modern Standard of Innovation</span>
+                                    </div>
+                                </div>
+                                <div class="text-[9px] text-slate-300 border border-brand-gold/20 px-2 py-0.5 rounded-full bg-brand-deep uppercase font-bold tracking-widest">
+                                    KKR DRAFT
+                                </div>
+                            </div>
+
+                            <!-- Creative Middle Details Layout -->
+                            <div class="relative z-10 flex flex-col justify-center items-start border-l-2 border-brand-gold pl-3.5 my-3 py-1">
+                                <p class="text-[9px] uppercase tracking-wider text-slate-400">Premium Print Layout</p>
+                                <p class="text-xs font-semibold text-slate-200">Arcot Corporate Standard</p>
+                            </div>
+
+                            <!-- Card Footer -->
+                            <div class="relative z-10 flex flex-col sm:flex-row justify-between items-start sm:items-end gap-2 border-t border-white/5 pt-3">
+                                <div class="text-[9px] text-slate-200 font-mono tracking-tight" id="cardContactText">
+                                    hello@vanguard.com • +91 73975 59177
+                                </div>
+                                <div class="text-[8px] text-slate-400 tracking-wider font-light flex items-center gap-1">
+                                    <i class="fa-solid fa-shield text-brand-gold"></i> Secured Vector Layout
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Info Tips -->
+                        <div class="mt-6 text-center text-xs text-slate-400 max-w-md">
+                            💡 <span class="font-bold text-slate-300 text-brand-gold">Notice:</span> The sandbox renders basic layouts. Final handoffs include high-resolution print-ready 300 DPI files with exact CMYK profiles.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section (Updated with AI Poster & Video menu card) -->
+    <section id="services" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10">
+        <div class="text-center space-y-4 mb-16">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold bg-brand-gold/10 px-3.5 py-1.5 rounded-full">Our Professional Capabilities</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">KKR Design Services</h2>
+            <p class="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto">
+                Discover clean, modern, and professional solutions customized directly for your company or promotional events.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-5">
+            
+            <!-- Service 1: Logo Design -->
+            <div class="group bg-brand-teal/30 hover:bg-brand-teal/70 border border-white/5 hover:border-brand-gold/30 rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+                <div>
+                    <div class="w-11 h-11 rounded-xl bg-brand-gold/10 flex items-center justify-center text-brand-gold text-lg group-hover:bg-brand-gold group-hover:text-brand-deep transition-all duration-300 mb-5">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </div>
+                    <h3 class="font-bold text-sm text-white mb-1.5">Logo Design</h3>
+                    <p class="text-[11px] text-slate-300 leading-relaxed font-light">
+                        Build your unique brand identity with stylized vector concepts, high scalability, and distinctive modern monograms.
+                    </p>
+                </div>
+                <div class="mt-5 flex items-center justify-between text-xs text-brand-gold group-hover:text-white">
+                    <span>Starts at ₹199</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+            </div>
+
+            <!-- Service 2: Visiting Card -->
+            <div class="group bg-brand-teal/30 hover:bg-brand-teal/70 border border-white/5 hover:border-brand-gold/30 rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+                <div>
+                    <div class="w-11 h-11 rounded-xl bg-brand-gold/10 flex items-center justify-center text-brand-gold text-lg group-hover:bg-brand-gold group-hover:text-brand-deep transition-all duration-300 mb-5">
+                        <i class="fa-solid fa-id-card"></i>
+                    </div>
+                    <h3 class="font-bold text-sm text-white mb-1.5">Visiting Cards</h3>
+                    <p class="text-[11px] text-slate-300 leading-relaxed font-light">
+                        Make a powerful first impression with clean, premium, professional layouts built for double-sided matte or gloss printing.
+                    </p>
+                </div>
+                <div class="mt-5 flex items-center justify-between text-xs text-brand-gold group-hover:text-white">
+                    <span>Promo Price ₹199</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+            </div>
+
+            <!-- Service 3: Pamphlets -->
+            <div class="group bg-brand-teal/30 hover:bg-brand-teal/70 border border-white/5 hover:border-brand-gold/30 rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+                <div>
+                    <div class="w-11 h-11 rounded-xl bg-brand-gold/10 flex items-center justify-center text-brand-gold text-lg group-hover:bg-brand-gold group-hover:text-brand-deep transition-all duration-300 mb-5">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 class="font-bold text-sm text-white mb-1.5">Pamphlet Design</h3>
+                    <p class="text-[11px] text-slate-300 leading-relaxed font-light">
+                        Complete single page or tri-fold layouts to showcase products, price listings, or corporate catalogs efficiently.
+                    </p>
+                </div>
+                <div class="mt-5 flex items-center justify-between text-xs text-brand-gold group-hover:text-white">
+                    <span>Promo Price ₹199</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+            </div>
+
+            <!-- Service 4: Posters -->
+            <div class="group bg-brand-teal/30 hover:bg-brand-teal/70 border border-white/5 hover:border-brand-gold/30 rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+                <div>
+                    <div class="w-11 h-11 rounded-xl bg-brand-gold/10 flex items-center justify-center text-brand-gold text-lg group-hover:bg-brand-gold group-hover:text-brand-deep transition-all duration-300 mb-5">
+                        <i class="fa-solid fa-images"></i>
+                    </div>
+                    <h3 class="font-bold text-sm text-white mb-1.5">Poster Design</h3>
+                    <p class="text-[11px] text-slate-300 leading-relaxed font-light">
+                        High-impact promotional visuals capturing instant attention for products, events, seminars, or sports meets.
+                    </p>
+                </div>
+                <div class="mt-5 flex items-center justify-between text-xs text-brand-gold group-hover:text-white">
+                    <span>Promo Price ₹199</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+            </div>
+
+            <!-- Service 5: Social Media Post Design -->
+            <div class="group bg-brand-teal/30 hover:bg-brand-teal/70 border border-white/5 hover:border-brand-gold/30 rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+                <div>
+                    <div class="w-11 h-11 rounded-xl bg-brand-gold/10 flex items-center justify-center text-brand-gold text-lg group-hover:bg-brand-gold group-hover:text-brand-deep transition-all duration-300 mb-5">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+                    <h3 class="font-bold text-sm text-white mb-1.5">Social Media Posts</h3>
+                    <p class="text-[11px] text-slate-300 leading-relaxed font-light">
+                        Boost your online business engagement with optimized creatives designed specifically for Facebook, Instagram, and WhatsApp.
+                    </p>
+                </div>
+                <div class="mt-5 flex items-center justify-between text-xs text-brand-gold group-hover:text-white">
+                    <span>Promo Price ₹199</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+            </div>
+
+            <!-- Service 6: NEW AI Poster & Video Ads -->
+            <div class="group bg-gradient-to-b from-brand-tealLight/50 to-brand-teal/30 hover:from-brand-teal/70 hover:to-brand-teal border border-brand-gold/30 hover:border-brand-gold rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between relative overflow-hidden">
+                <div class="absolute -top-3 -right-3 bg-brand-gold text-brand-deep text-[8px] font-black tracking-widest px-3 py-1 rotate-12 uppercase">
+                    New AI
+                </div>
+                <div>
+                    <div class="w-11 h-11 rounded-xl bg-brand-gold/20 flex items-center justify-center text-brand-gold text-lg group-hover:bg-brand-gold group-hover:text-brand-deep transition-all duration-300 mb-5 text-glow">
+                        <i class="fa-solid fa-wand-magic-sparkles animate-pulse"></i>
+                    </div>
+                    <h3 class="font-bold text-sm text-white mb-1.5">AI Poster & Video</h3>
+                    <p class="text-[11px] text-slate-300 leading-relaxed font-light">
+                        Leverage generative artificial intelligence to render cinematic promotional poster backgrounds & engagement-optimized video shorts/reels.
+                    </p>
+                </div>
+                <div class="mt-5 flex items-center justify-between text-xs text-brand-gold group-hover:text-white font-bold">
+                    <span>Promo Price ₹199</span>
+                    <i class="fa-solid fa-clapperboard"></i>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Project Budget / Cost Estimator -->
+    <section id="estimator" class="py-20 bg-brand-dark/20 relative border-t border-white/5 px-4 sm:px-6 lg:px-8 z-10">
+        <div class="max-w-4xl mx-auto bg-gradient-to-br from-brand-teal to-brand-deep rounded-3xl border border-brand-gold/30 p-6 sm:p-10 shadow-2xl relative">
+            <div class="absolute -right-8 -top-8 w-24 h-24 bg-brand-gold/10 rounded-full blur-xl"></div>
+            
+            <div class="text-center space-y-3 mb-8">
+                <span class="text-xs font-bold text-brand-gold uppercase tracking-widest">Get Transparent pricing</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white">Insta-Quote Budget Planner</h2>
+                <p class="text-xs sm:text-sm text-slate-300">Choose your creative requirements below to see your custom KKR Designs proposal amount instantly!</p>
+            </div>
+
+            <!-- Interactive Pricing Inputs (Expanded with AI Video) -->
+            <div class="space-y-6">
+                
+                <!-- Services Selection List with original promo slashed parameters -->
+                <div>
+                    <label class="block text-xs font-bold text-slate-300 uppercase tracking-widest mb-3">Select Services Needed</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <label class="flex items-center justify-between p-3.5 rounded-xl border border-white/15 bg-brand-deep/60 cursor-pointer hover:border-brand-gold transition-all">
+                            <span class="flex items-center gap-2">
+                                <input type="checkbox" id="estLogo" checked class="w-4 h-4 text-brand-gold focus:ring-brand-gold accent-brand-gold bg-brand-deep" onchange="calcBudget()">
+                                <span class="text-xs sm:text-sm text-slate-200">Creative Logo Design</span>
+                            </span>
+                            <span class="text-xs font-bold text-brand-gold">₹199 <span class="text-[10px] line-through text-slate-400 font-normal">₹500</span></span>
+                        </label>
+
+                        <label class="flex items-center justify-between p-3.5 rounded-xl border border-white/15 bg-brand-deep/60 cursor-pointer hover:border-brand-gold transition-all">
+                            <span class="flex items-center gap-2">
+                                <input type="checkbox" id="estCard" checked class="w-4 h-4 text-brand-gold focus:ring-brand-gold accent-brand-gold bg-brand-deep" onchange="calcBudget()">
+                                <span class="text-xs sm:text-sm text-slate-200">Visiting Card Layout</span>
+                            </span>
+                            <span class="text-xs font-bold text-brand-gold">₹199 <span class="text-[10px] line-through text-slate-400 font-normal">₹500</span></span>
+                        </label>
+
+                        <label class="flex items-center justify-between p-3.5 rounded-xl border border-white/15 bg-brand-deep/60 cursor-pointer hover:border-brand-gold transition-all">
+                            <span class="flex items-center gap-2">
+                                <input type="checkbox" id="estPoster" class="w-4 h-4 text-brand-gold focus:ring-brand-gold accent-brand-gold bg-brand-deep" onchange="calcBudget()">
+                                <span class="text-xs sm:text-sm text-slate-200">Promotional Event Poster</span>
+                            </span>
+                            <span class="text-xs font-bold text-brand-gold">₹199 <span class="text-[10px] line-through text-slate-400 font-normal">₹500</span></span>
+                        </label>
+
+                        <label class="flex items-center justify-between p-3.5 rounded-xl border border-white/15 bg-brand-deep/60 cursor-pointer hover:border-brand-gold transition-all">
+                            <span class="flex items-center gap-2">
+                                <input type="checkbox" id="estAIVideo" class="w-4 h-4 text-brand-gold focus:ring-brand-gold accent-brand-gold bg-brand-deep" onchange="calcBudget()">
+                                <span class="text-xs sm:text-sm text-slate-200 font-semibold text-brand-gold">AI Poster & Video Ads (New)</span>
+                            </span>
+                            <span class="text-xs font-bold text-brand-gold">₹199 <span class="text-[10px] line-through text-slate-400 font-normal">₹500</span></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Slider for variations -->
+                <div>
+                    <div class="flex justify-between items-center mb-2">
+                        <label class="block text-xs font-bold text-slate-300 uppercase tracking-widest">Number of Design Iterations</label>
+                        <span id="iterValue" class="text-xs font-bold bg-brand-gold/10 text-brand-gold px-2 py-0.5 rounded">3 Rounds</span>
+                    </div>
+                    <input type="range" id="estIterations" min="1" max="5" value="3" class="w-full h-1.5 bg-brand-deep rounded-lg appearance-none cursor-pointer accent-brand-gold" oninput="calcBudget()">
+                    <div class="flex justify-between text-[10px] text-slate-400 mt-1">
+                        <span>1 Round (Quick execution)</span>
+                        <span>3 Rounds (Popular)</span>
+                        <span>5 Rounds (Elite premium)</span>
+                    </div>
+                </div>
+
+                <!-- Select Timeline multiplier -->
+                <div>
+                    <label class="block text-xs font-bold text-slate-300 uppercase tracking-widest mb-2">Delivery Timeline Requirement</label>
+                    <select id="estTimeline" class="w-full bg-brand-deep border border-white/15 rounded-xl px-4 py-3 text-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-gold transition-all text-xs sm:text-sm" onchange="calcBudget()">
+                        <option value="standard">Standard Execution (3-4 working days) - Base Promo Rate</option>
+                        <option value="express">Priority Execution (24-48 hours) - Add ₹100 Only</option>
+                    </select>
+                </div>
+
+                <!-- Estimate result Display board -->
+                <div class="bg-brand-deep/85 border border-white/10 rounded-2xl p-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+                    <div class="text-center sm:text-left">
+                        <p class="text-[10px] uppercase tracking-widest text-slate-400 font-semibold">Estimated Promotional Cost</p>
+                        <p class="text-3xl font-display font-black text-brand-gold mt-1" id="totalEstimate">₹398</p>
+                        <p class="text-[9px] text-slate-400 mt-1">*Tax inclusive. Full transparent delivery and source vectors included.</p>
+                    </div>
+                    <button onclick="bookWithEstimate()" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-gradient-to-r from-brand-gold to-yellow-500 font-bold text-xs text-brand-deep uppercase tracking-wider shadow-lg hover:scale-102 transition-all">
+                        Lock This Quote & Book
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section with Real Promotional Images -->
+    <section id="portfolio" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10">
+        <div class="text-center space-y-4 mb-12">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold bg-brand-gold/10 px-3.5 py-1.5 rounded-full">Exquisite Showroom</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">Our Masterpiece Gallery</h2>
+            <p class="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto">
+                Explore a handpicked collection of posters, corporate visiting cards, pamphlets, and elite identities built directly for business growth.
+            </p>
+
+            <!-- Interactive Filters (Upgraded to include Canva Designs folder) -->
+            <div class="flex flex-wrap justify-center items-center gap-2 pt-6">
+                <button onclick="filterPortfolio('all')" class="port-filter-btn px-4 py-2 rounded-full border border-brand-gold bg-brand-gold/10 text-xs font-semibold text-white transition-all">All Works</button>
+                <button onclick="filterPortfolio('canva')" class="port-filter-btn px-4 py-2 rounded-full border border-white/5 bg-brand-dark text-xs font-semibold text-slate-300 hover:border-white/20 transition-all flex items-center gap-1.5">
+                    <i class="fa-solid fa-folder-open text-brand-gold"></i>
+                    <span>Canva Posters</span>
+                </button>
+                <button onclick="filterPortfolio('heritage')" class="port-filter-btn px-4 py-2 rounded-full border border-white/5 bg-brand-dark text-xs font-semibold text-slate-300 hover:border-white/20 transition-all">Heritage & Temples</button>
+                <button onclick="filterPortfolio('tourism')" class="port-filter-btn px-4 py-2 rounded-full border border-white/5 bg-brand-dark text-xs font-semibold text-slate-300 hover:border-white/20 transition-all">Tourism & Nature</button>
+                <button onclick="filterPortfolio('identity')" class="port-filter-btn px-4 py-2 rounded-full border border-white/5 bg-brand-dark text-xs font-semibold text-slate-300 hover:border-white/20 transition-all">Brand Identity & Ads</button>
+            </div>
+        </div>
+
+        <!-- Portfolio Grid items (Featuring your massive high-fidelity collection) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 max-w-7xl mx-auto animate-fadeIn" id="portfolioContainer">
+            
+            <!-- ====== CANVA POSTER WORKS FOLDER ====== -->
+            
+            <!-- Canva 1: Vietnam Travel (VIETNAM.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-brand-gold/20 rounded-2xl overflow-hidden hover:border-brand-gold transition-all duration-300" data-category="canva">
+                <div class="relative overflow-hidden aspect-[3/4] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="VIETNAM.png" alt="Explore Vietnam Travel Campaign" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x800/03171b/eab308?text=Vietnam+Travel'">
+                    <div class="absolute inset-0 bg-brand-teal/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Explore Vietnam Travel campaign', 'canva', 'A highly colorful travel flyer containing premium overlays of the Golden Bridge in Ba Na Hills and historic city train streets. Created in Canva.', 'VIETNAM.png')" class="px-4 py-2 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Canva Layout
+                        </button>
+                    </div>
+                </div>
+                <div class="p-4 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold flex items-center gap-1"><i class="fa-solid fa-wand-magic-sparkles text-[9px]"></i> Canva Design</span>
+                    <h4 class="font-bold text-slate-100 text-sm">Explore Vietnam Odyssey</h4>
+                    <p class="text-[11px] text-slate-400 font-light">Scenic multi-layer travel advertisement presenting landmark routes.</p>
+                </div>
+            </div>
+
+            <!-- Canva 2: Black Friday Sale (Image.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-brand-gold/20 rounded-2xl overflow-hidden hover:border-brand-gold transition-all duration-300" data-category="canva">
+                <div class="relative overflow-hidden aspect-[3/4] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="Image.png" alt="Borcelle Black Friday Sneaker Ad" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x800/03171b/eab308?text=Black+Friday'">
+                    <div class="absolute inset-0 bg-brand-teal/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Borcelle Black Friday Sneaker Ad', 'canva', 'High-contrast neon green and charcoal grey sports sneaker sale ad. Features custom text-shadow paths and clean layout guidelines.', 'Image.png')" class="px-4 py-2 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Canva Layout
+                        </button>
+                    </div>
+                </div>
+                <div class="p-4 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold flex items-center gap-1"><i class="fa-solid fa-wand-magic-sparkles text-[9px]"></i> Canva Design</span>
+                    <h4 class="font-bold text-slate-100 text-sm">Black Friday Borcelle Store</h4>
+                    <p class="text-[11px] text-slate-400 font-light">High-impact retail promotional graphic with 50% discount layout.</p>
+                </div>
+            </div>
+
+            <!-- Canva 3: Digital Marketing Agency (DIGITAL MARKETING.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-brand-gold/20 rounded-2xl overflow-hidden hover:border-brand-gold transition-all duration-300" data-category="canva">
+                <div class="relative overflow-hidden aspect-[3/4] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="DIGITAL MARKETING.png" alt="Digital Marketing Agency Poster" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x800/03171b/eab308?text=Digital+Marketing'">
+                    <div class="absolute inset-0 bg-brand-teal/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Digital Ocean Marketing Agency', 'canva', 'Vibrant flat yellow layout displaying search optimization, strategy, analytics, and social management modules. Created in Canva.', 'DIGITAL MARKETING.png')" class="px-4 py-2 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Canva Layout
+                        </button>
+                    </div>
+                </div>
+                <div class="p-4 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold flex items-center gap-1"><i class="fa-solid fa-wand-magic-sparkles text-[9px]"></i> Canva Design</span>
+                    <h4 class="font-bold text-slate-100 text-sm">Digital Marketing Agency</h4>
+                    <p class="text-[11px] text-slate-400 font-light">Corporate infographic banner with vector flat icons and contact layout.</p>
+                </div>
+            </div>
+
+            <!-- Canva 4: Corporate Leadership Training (Leadership.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-brand-gold/20 rounded-2xl overflow-hidden hover:border-brand-gold transition-all duration-300" data-category="canva">
+                <div class="relative overflow-hidden aspect-[3/4] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="Leadership.png" alt="Corporate Team Building Poster" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x800/03171b/eab308?text=Leadership+Program'">
+                    <div class="absolute inset-0 bg-brand-teal/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Corporate Leadership Poster', 'canva', 'Clean corporate workshop poster emphasizing teamwork and productivity. Features modern vector graphics and professional grid guidelines.', 'Leadership.png')" class="px-4 py-2 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Canva Layout
+                        </button>
+                    </div>
+                </div>
+                <div class="p-4 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold flex items-center gap-1"><i class="fa-solid fa-wand-magic-sparkles text-[9px]"></i> Canva Design</span>
+                    <h4 class="font-bold text-slate-100 text-sm">Corporate Team Building</h4>
+                    <p class="text-[11px] text-slate-400 font-light">Sleek burgundy and grey poster detailing executive training goals.</p>
+                </div>
+            </div>
+
+            <!-- Canva 5: Vogue Fashion Aura (AURA.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-brand-gold/20 rounded-2xl overflow-hidden hover:border-brand-gold transition-all duration-300" data-category="canva">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="AURA.png" alt="Aura Vogue Style Icon of India Campaign" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Aura+Fashion'">
+                    <div class="absolute inset-0 bg-brand-teal/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Aura Vogue Campaign', 'canva', 'Minimalist fashion campaign with repeating editorial headers, custom line wave vector curves, and sophisticated background grading.', 'AURA.png')" class="px-4 py-2 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Canva Layout
+                        </button>
+                    </div>
+                </div>
+                <div class="p-4 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold flex items-center gap-1"><i class="fa-solid fa-wand-magic-sparkles text-[9px]"></i> Canva Design</span>
+                    <h4 class="font-bold text-slate-100 text-sm">Vogue Aura Model Campaign</h4>
+                    <p class="text-[11px] text-slate-400 font-light">Sophisticated fashion model announcement with custom typography layouts.</p>
+                </div>
+            </div>
+
+            <!-- Canva 6: Velora Fashion Campaign (WOOLA.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-brand-gold/20 rounded-2xl overflow-hidden hover:border-brand-gold transition-all duration-300" data-category="canva">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="WOOLA.png" alt="Velora Fashion Campaign Banner" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Velora+Fashion'">
+                    <div class="absolute inset-0 bg-brand-teal/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Velora Fashion Campaign', 'canva', 'Vibrant light-blue fashion layout detailing lifestyle handbags and footwear. Modern text overlays and sine waves create depth.', 'WOOLA.png')" class="px-4 py-2 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Canva Layout
+                        </button>
+                    </div>
+                </div>
+                <div class="p-4 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold flex items-center gap-1"><i class="fa-solid fa-wand-magic-sparkles text-[9px]"></i> Canva Design</span>
+                    <h4 class="font-bold text-slate-100 text-sm">Velora Lifestyle Campaign</h4>
+                    <p class="text-[11px] text-slate-400 font-light">E-commerce apparel poster utilizing high-contrast pastel gradients.</p>
+                </div>
+            </div>
+
+            <!-- Canva 7: TATA IPL 2026 Stay Tuned (Game (2).png) -->
+            <div class="portfolio-item group bg-brand-dark border border-brand-gold/20 rounded-2xl overflow-hidden hover:border-brand-gold transition-all duration-300" data-category="canva">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="Game (2).png" alt="TATA IPL 2026 Stay Tuned Poster" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=IPL+2026'">
+                    <div class="absolute inset-0 bg-brand-teal/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('TATA IPL 2026 Campaign', 'canva', 'Vibrant sports promotion flyer featuring franchise captains standing in a stadium. Highlights storm effects and bold typography.', 'Game (2).png')" class="px-4 py-2 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Canva Layout
+                        </button>
+                    </div>
+                </div>
+                <div class="p-4 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold flex items-center gap-1"><i class="fa-solid fa-wand-magic-sparkles text-[9px]"></i> Canva Design</span>
+                    <h4 class="font-bold text-slate-100 text-sm">TATA IPL 2026 Announcement</h4>
+                    <p class="text-[11px] text-slate-400 font-light">High-energy cricket championship campaign featuring custom lightning filters.</p>
+                </div>
+            </div>
+
+            <!-- Canva 8: Digital Solutions Laptop (MOVIE TIME.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-brand-gold/20 rounded-2xl overflow-hidden hover:border-brand-gold transition-all duration-300" data-category="canva">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="MOVIE TIME.png" alt="Digital Marketing Solutions Banner" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Digital+Solutions'">
+                    <div class="absolute inset-0 bg-brand-teal/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Digital Marketing Solutions', 'canva', 'Minimalist graphic illustrating corporate digital strategies. Features clean flat illustrations with bright orange blocks.', 'MOVIE TIME.png')" class="px-4 py-2 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Canva Layout
+                        </button>
+                    </div>
+                </div>
+                <div class="p-4 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold flex items-center gap-1"><i class="fa-solid fa-wand-magic-sparkles text-[9px]"></i> Canva Design</span>
+                    <h4 class="font-bold text-slate-100 text-sm">Digital Marketing Solutions</h4>
+                    <p class="text-[11px] text-slate-400 font-light">Minimalist 3D-assisted corporate flyer designed for consulting brands.</p>
+                </div>
+            </div>
+
+            <!-- Canva 9: Brew & Brown Cafe (Brew & brown.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-brand-gold/20 rounded-2xl overflow-hidden hover:border-brand-gold transition-all duration-300" data-category="canva">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="Brew & brown.png" alt="Brew & Brown Cafe Opening Poster" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Brew+and+Brown'">
+                    <div class="absolute inset-0 bg-brand-teal/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Brew & Brown Cafe Poster', 'canva', 'Appetizing cream-beige café launch ad. Features flying roasted beans, warm lattes, and a clean discount seal.', 'Brew & brown.png')" class="px-4 py-2 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Canva Layout
+                        </button>
+                    </div>
+                </div>
+                <div class="p-4 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold flex items-center gap-1"><i class="fa-solid fa-wand-magic-sparkles text-[9px]"></i> Canva Design</span>
+                    <h4 class="font-bold text-slate-100 text-sm">Brew & Brown Coffee launch</h4>
+                    <p class="text-[11px] text-slate-400 font-light">Warm organic café banner designed to emphasize premium espresso blends.</p>
+                </div>
+            </div>
+
+            <!-- ====== STANDARD PORTFOLIO WORKS FOLDER ====== -->
+            
+            <!-- Work 1: Bannari Amman Temple (1000201330.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-white/5 rounded-2xl overflow-hidden hover:border-brand-gold/30 transition-all duration-300" data-category="heritage">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="1000201330.png" alt="Bannari Amman Temple Poster" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Bannari+Amman'">
+                    <div class="absolute inset-0 bg-brand-teal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Bannari Amman Temple', 'heritage', 'Experience the spiritual aura and timeless heritage of Bannari Amman Temple. Designed using custom dark overlays and traditional gold motifs.', '1000201330.png')" class="px-5 py-2.5 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Masterpiece
+                        </button>
+                    </div>
+                </div>
+                <div class="p-5 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold">Heritage & Traditions</span>
+                    <h4 class="font-bold text-slate-100 text-base">Bannari Amman Temple</h4>
+                    <p class="text-xs text-slate-400 font-light">Custom vector design reflecting divine aura and heritage aesthetics.</p>
+                </div>
+            </div>
+
+            <!-- Work 2: Thindal Murugan Temple (1000201331.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-white/5 rounded-2xl overflow-hidden hover:border-brand-gold/30 transition-all duration-300" data-category="heritage">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="1000201331.png" alt="Thindal Murugan Temple Poster" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Thindal+Murugan'">
+                    <div class="absolute inset-0 bg-brand-teal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Thindal Murugan Temple', 'heritage', 'Beautifully rendered hill-shrine representation showcasing heritage and natural tranquility. Clean modern grid lines meet traditional Tamil typography.', '1000201331.png')" class="px-5 py-2.5 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Masterpiece
+                        </button>
+                    </div>
+                </div>
+                <div class="p-5 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold">Spiritual & Faith</span>
+                    <h4 class="font-bold text-slate-100 text-base">Thindal Murugan Temple</h4>
+                    <p class="text-xs text-slate-400 font-light">Erode district hill-shrine composition with customized vector outline icons.</p>
+                </div>
+            </div>
+
+            <!-- Work 3: Dhimbam Scenic (1000201332.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-white/5 rounded-2xl overflow-hidden hover:border-brand-gold/30 transition-all duration-300" data-category="tourism">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="1000201332.png" alt="Scenic Dhimbam Ghat Road Poster" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Dhimbam+Ghat'">
+                    <div class="absolute inset-0 bg-brand-teal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Scenic Dhimbam Ghat Road', 'tourism', 'High-impact layout showcasing the winding 27 Hairpin Bends. Clean alignment and bespoke nature graphics detailing biodiversity and forest paths.', '1000201332.png')" class="px-5 py-2.5 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Masterpiece
+                        </button>
+                    </div>
+                </div>
+                <div class="p-5 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold">Tourism & Wilderness</span>
+                    <h4 class="font-bold text-slate-100 text-base">Dhimbam Ghat Road</h4>
+                    <p class="text-xs text-slate-400 font-light">Scenic hairpin bend roadmap flyer showcasing Tamil Nadu transport curves.</p>
+                </div>
+            </div>
+
+            <!-- Work 4: Bhavanisagar Dam (1000201334.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-white/5 rounded-2xl overflow-hidden hover:border-brand-gold/30 transition-all duration-300" data-category="tourism">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="1000201334.png" alt="Bhavanisagar Dam Poster" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Bhavanisagar+Dam'">
+                    <div class="absolute inset-0 bg-brand-teal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Bhavanisagar Dam', 'tourism', 'Showcases Erode’s epic engineering wonder. Clean, high-contrast typography juxtaposed against dynamic water currents and mountain ranges.', '1000201334.png')" class="px-5 py-2.5 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Masterpiece
+                        </button>
+                    </div>
+                </div>
+                <div class="p-5 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold">Nature & Engineering</span>
+                    <h4 class="font-bold text-slate-100 text-base">Bhavanisagar Dam</h4>
+                    <p class="text-xs text-slate-400 font-light">Bold architectural poster with premium color grading and water flows.</p>
+                </div>
+            </div>
+
+            <!-- Work 5: Chennimalai hills Temple (1000201335.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-white/5 rounded-2xl overflow-hidden hover:border-brand-gold/30 transition-all duration-300" data-category="heritage">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="1000201335.png" alt="Chennimalai hills Murugan Temple Poster" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Chennimalai+Temple'">
+                    <div class="absolute inset-0 bg-brand-teal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Subramaniya Swamy Temple', 'heritage', 'Cinematic aerial perspective showing the Subramaniya Swamy Temple atop scenic Chennimalai hills. Warm sunset overlay matching premium Tamil brand assets.', '1000201335.png')" class="px-5 py-2.5 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Masterpiece
+                        </button>
+                    </div>
+                </div>
+                <div class="p-5 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold">Sacred Abode</span>
+                    <h4 class="font-bold text-slate-100 text-base">Chennimalai hills Temple</h4>
+                    <p class="text-xs text-slate-400 font-light">Scenic landscape layout featuring warm golden hour typography overlays.</p>
+                </div>
+            </div>
+
+            <!-- Work 6: Cuddalore District Mangroves (1000200725.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-white/5 rounded-2xl overflow-hidden hover:border-brand-gold/30 transition-all duration-300" data-category="tourism">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="1000200725.png" alt="Cuddalore Mangrove Scenic Poster" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Cuddalore+Mangrove'">
+                    <div class="absolute inset-0 bg-brand-teal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Cuddalore District Mangroves', 'tourism', 'Bespoke native Tamil layout promoting Cuddalore district mangroves. Crisp serif titles layered on rich organic water reflections.', '1000200725.png')" class="px-5 py-2.5 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Masterpiece
+                        </button>
+                    </div>
+                </div>
+                <div class="p-5 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold">District Promotion</span>
+                    <h4 class="font-bold text-slate-100 text-base">Cuddalore Mangroves (Tamil)</h4>
+                    <p class="text-xs text-slate-400 font-light">Elegant Tamil font-rendering matched with custom nature borders.</p>
+                </div>
+            </div>
+
+            <!-- Work 7: Cuddalore District Heritage (1000200724.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-white/5 rounded-2xl overflow-hidden hover:border-brand-gold/30 transition-all duration-300" data-category="heritage">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="1000200724.png" alt="Discover Cuddalore Heritage Poster" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Cuddalore+Heritage'">
+                    <div class="absolute inset-0 bg-brand-teal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Discover Cuddalore District', 'heritage', 'Breathtaking photo-manipulation collage showing Nataraja Chidambaram, coastal boats, and historic architecture. Highlights nature and heritage.', '1000200724.png')" class="px-5 py-2.5 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Masterpiece
+                        </button>
+                    </div>
+                </div>
+                <div class="p-5 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold">Culture & History</span>
+                    <h4 class="font-bold text-slate-100 text-base">Discover Cuddalore Heritage</h4>
+                    <p class="text-xs text-slate-400 font-light">Scenic multi-image digital composite utilizing custom vector ink splashes.</p>
+                </div>
+            </div>
+
+            <!-- Work 8: Cuddalore District Tourism (1000200723.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-white/5 rounded-2xl overflow-hidden hover:border-brand-gold/30 transition-all duration-300" data-category="tourism">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="1000200723.png" alt="Cuddalore District Tourism Showcase" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Cuddalore+Tourism'">
+                    <div class="absolute inset-0 bg-brand-teal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Cuddalore District Tourism', 'tourism', 'Structured informational brochure layout detailing heritage, beaches, backwaters, and vibrant regional culture. Features custom office coordinates.', '1000200723.png')" class="px-5 py-2.5 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Masterpiece
+                        </button>
+                    </div>
+                </div>
+                <div class="p-5 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold">Brochure Design</span>
+                    <h4 class="font-bold text-slate-100 text-base">Cuddalore Tourism Showcase</h4>
+                    <p class="text-xs text-slate-400 font-light">Multi-grid portfolio pamphlet showing scenic beaches and historic temples.</p>
+                </div>
+            </div>
+
+            <!-- Work 9: Salem District Majestic Murugan (1000200545.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-white/5 rounded-2xl overflow-hidden hover:border-brand-gold/30 transition-all duration-300" data-category="heritage">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="1000200545.png" alt="Salem District Murugan & Yercaud Waterfall Poster" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Salem+District'">
+                    <div class="absolute inset-0 bg-brand-teal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Salem District Murugan & Yercaud', 'heritage', 'Majestic representation of Salem district. Highlighting the giant Murugan statue, beautiful gushing waterfalls, and lush Yercaud curves.', '1000200545.png')" class="px-5 py-2.5 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Masterpiece
+                        </button>
+                    </div>
+                </div>
+                <div class="p-5 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold">Majestic Statue</span>
+                    <h4 class="font-bold text-slate-100 text-base">Salem District (Tamil)</h4>
+                    <p class="text-xs text-slate-400 font-light">Traditional typography combined with vibrant wilderness graphics.</p>
+                </div>
+            </div>
+
+            <!-- Work 10: Salem District Nature (1000200544.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-white/5 rounded-2xl overflow-hidden hover:border-brand-gold/30 transition-all duration-300" data-category="tourism">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="1000200544.png" alt="Salem District Heritage & Nature Poster" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Salem+District+Nature'">
+                    <div class="absolute inset-0 bg-brand-teal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Salem District Nature & Dam', 'tourism', 'Premium forest trail road poster combined with misty hills and dam reservoir. Perfect tourist guide layout.', '1000200544.png')" class="px-5 py-2.5 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Masterpiece
+                        </button>
+                    </div>
+                </div>
+                <div class="p-5 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold">Nature Retreat</span>
+                    <h4 class="font-bold text-slate-100 text-base">Salem District Nature</h4>
+                    <p class="text-xs text-slate-400 font-light">Sophisticated typography layered over misty mountain ranges and forest roads.</p>
+                </div>
+            </div>
+
+            <!-- Work 11: Monogram Logo (31e48c02-4d7a-42a1-9e9c-a4007dfd7b17.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-white/5 rounded-2xl overflow-hidden hover:border-brand-gold/30 transition-all duration-300" data-category="identity">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="31e48c02-4d7a-42a1-9e9c-a4007dfd7b17.png" alt="KKR Logo Design Portfolio" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Logo+Design'">
+                    <div class="absolute inset-0 bg-brand-teal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Professional Logo Design', 'identity', 'Sleek geometric monogram layout crafted with overlapping golden vector contours, projecting heritage, security, and legacy.', '31e48c02-4d7a-42a1-9e9c-a4007dfd7b17.png')" class="px-5 py-2.5 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Masterpiece
+                        </button>
+                    </div>
+                </div>
+                <div class="p-5 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold">Brand Identity</span>
+                    <h4 class="font-bold text-slate-100 text-base">Signature Monogram Logo</h4>
+                    <p class="text-xs text-slate-400 font-light">Highly scalable vector monogram designed for local and global corporations.</p>
+                </div>
+            </div>
+
+            <!-- Work 12: Premium Business Card (f44b9aeb-d2dc-4cec-9a51-a8958dd848d8.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-white/5 rounded-2xl overflow-hidden hover:border-brand-gold/30 transition-all duration-300" data-category="identity">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="f44b9aeb-d2dc-4cec-9a51-a8958dd848d8.png" alt="KKR Corporate Visiting Card Portfolio" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Visiting+Card'">
+                    <div class="absolute inset-0 bg-brand-teal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Creative Visiting Card', 'identity', 'Clean, sleek, and professional double-sided corporate visiting card designed with precise geometric petrol green stripes.', 'f44b9aeb-d2dc-4cec-9a51-a8958dd848d8.png')" class="px-5 py-2.5 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Masterpiece
+                        </button>
+                    </div>
+                </div>
+                <div class="p-5 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold">Business Identity</span>
+                    <h4 class="font-bold text-slate-100 text-base">Premium Business Card</h4>
+                    <p class="text-xs text-slate-400 font-light">High quality double-sided visiting card built for premium printing.</p>
+                </div>
+            </div>
+
+            <!-- Work 13: Instagram Ad (8210a903-109a-48f4-a81c-f5c46f1efb35.png) -->
+            <div class="portfolio-item group bg-brand-dark border border-white/5 rounded-2xl overflow-hidden hover:border-brand-gold/30 transition-all duration-300" data-category="identity">
+                <div class="relative overflow-hidden aspect-[1/1] bg-[#020c0e] flex items-center justify-center p-2">
+                    <img src="8210a903-109a-48f4-a81c-f5c46f1efb35.png" alt="KKR Social Media Ad Showcase" class="w-full h-full object-cover rounded-xl transition-all duration-300 group-hover:scale-105" onerror="this.src='https://placehold.co/600x600/03171b/eab308?text=Social+Media'">
+                    <div class="absolute inset-0 bg-brand-teal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10 backdrop-blur-sm">
+                        <button onclick="openModal('Social Media Post Layout', 'identity', 'Platform optimized creative designed to boost online presence. Promotes brand it, design it, and grow it.', '8210a903-109a-48f4-a81c-f5c46f1efb35.png')" class="px-5 py-2.5 rounded-xl bg-brand-gold text-brand-deep text-xs font-bold shadow-lg flex items-center gap-1">
+                            <i class="fa-solid fa-expand"></i> Inspect Masterpiece
+                        </button>
+                    </div>
+                </div>
+                <div class="p-5 space-y-1">
+                    <span class="text-[10px] uppercase font-bold tracking-wider text-brand-gold">Digital Marketing</span>
+                    <h4 class="font-bold text-slate-100 text-base">Instagram & Social Media Ad</h4>
+                    <p class="text-xs text-slate-400 font-light">Optimized creative built specifically for Instagram stories, feeds, and ads.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- The Creative Process Timeline Section -->
+    <section id="process" class="py-20 bg-brand-dark/40 border-y border-white/5 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center space-y-4 mb-16">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold bg-brand-gold/10 px-3.5 py-1.5 rounded-full">Our Professional Flow</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">How We Craft Perfection</h2>
+                <p class="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto">
+                    A simple and responsive step-by-step framework to transition your creative project from draft concept to absolute reality.
+                </p>
+            </div>
+
+            <!-- Responsive Timeline cards -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                
+                <!-- Step 1 -->
+                <div class="relative bg-brand-deep/80 border border-white/5 hover:border-brand-gold/30 rounded-2xl p-6 space-y-4 transition-all">
+                    <div class="absolute -top-5 left-6 w-10 h-10 rounded-xl bg-brand-gold flex items-center justify-center font-display font-extrabold text-brand-deep shadow-lg">
+                        01
+                    </div>
+                    <div class="pt-2">
+                        <h4 class="font-bold text-base text-slate-100 mb-1 flex items-center gap-2">
+                            <span>Requirement Discovery</span>
+                            <i class="fa-regular fa-lightbulb text-brand-gold text-xs"></i>
+                        </h4>
+                        <p class="text-xs text-slate-400 leading-relaxed font-light">
+                            We discuss your target audience, colors, layout dimensions, and business coordinates to lay down structural guidelines.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative bg-brand-deep/80 border border-white/5 hover:border-brand-gold/30 rounded-2xl p-6 space-y-4 transition-all">
+                    <div class="absolute -top-5 left-6 w-10 h-10 rounded-xl bg-brand-tealLight flex items-center justify-center font-display font-extrabold text-white shadow-lg">
+                        02
+                    </div>
+                    <div class="pt-2">
+                        <h4 class="font-bold text-base text-slate-100 mb-1 flex items-center gap-2">
+                            <span>Creative Drafting</span>
+                            <i class="fa-solid fa-bezier-curve text-brand-gold text-xs"></i>
+                        </h4>
+                        <p class="text-xs text-slate-400 leading-relaxed font-light">
+                            Our team structures modern variations with gorgeous typography, ensuring all brand elements balance perfectly.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative bg-brand-deep/80 border border-white/5 hover:border-brand-gold/30 rounded-2xl p-6 space-y-4 transition-all">
+                    <div class="absolute -top-5 left-6 w-10 h-10 rounded-xl bg-brand-gold flex items-center justify-center font-display font-extrabold text-brand-deep shadow-lg">
+                        03
+                    </div>
+                    <div class="pt-2">
+                        <h4 class="font-bold text-base text-slate-100 mb-1 flex items-center gap-2">
+                            <span>Revision & Perfecting</span>
+                            <i class="fa-regular fa-comments text-brand-gold text-xs"></i>
+                        </h4>
+                        <p class="text-xs text-slate-400 leading-relaxed font-light">
+                            We share layouts for client feedback and integrate prompt alterations to align with expectations.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative bg-brand-deep/80 border border-white/5 hover:border-brand-gold/30 rounded-2xl p-6 space-y-4 transition-all">
+                    <div class="absolute -top-5 left-6 w-10 h-10 rounded-xl bg-emerald-500 flex items-center justify-center font-display font-extrabold text-brand-deep shadow-lg">
+                        04
+                    </div>
+                    <div class="pt-2">
+                        <h4 class="font-bold text-base text-slate-100 mb-1 flex items-center gap-2">
+                            <span>Vector Handoff</span>
+                            <i class="fa-solid fa-circle-check text-brand-gold text-xs"></i>
+                        </h4>
+                        <p class="text-xs text-slate-400 leading-relaxed font-light">
+                            You receive print-ready 300 DPI layout designs and scalable source formats with secure intellectual property rights.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Slider Section -->
+    <section id="testimonials" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10">
+        <div class="text-center space-y-4 mb-16">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold bg-brand-gold/10 px-3.5 py-1.5 rounded-full">Client Praise</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">Loved By Local Businesses</h2>
+            <p class="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto">
+                Don't just take our word for it. Here is what leading entrepreneurs say about our custom corporate materials and fast executions.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Testimonial 1 -->
+            <div class="bg-brand-dark border border-white/5 rounded-2xl p-6 sm:p-8 space-y-6 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div class="flex gap-1 text-brand-gold text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-slate-300 leading-relaxed font-light italic">
+                        "Outstanding design quality! The poster KKR designs made for our sports promotions was visually stunning and perfectly captured the energy we wanted. Highly professional team."
+                    </p>
+                </div>
+                <div class="flex items-center gap-3.5 pt-4 border-t border-white/5">
+                    <div class="w-10 h-10 rounded-full bg-brand-gold/10 flex items-center justify-center font-bold text-brand-gold text-sm">
+                        TT
+                    </div>
+                    <div>
+                        <h5 class="text-sm font-bold text-slate-100">T. Thangamari</h5>
+                        <p class="text-[10px] text-slate-400">Sports Event Director</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="bg-brand-dark border border-white/5 rounded-2xl p-6 sm:p-8 space-y-6 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div class="flex gap-1 text-brand-gold text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-slate-300 leading-relaxed font-light italic">
+                        "Very creative and professional work. The layout and rich colors really made our fashion promotion posters stand out in the crowded market. Delivered ahead of schedule!"
+                    </p>
+                </div>
+                <div class="flex items-center gap-3.5 pt-4 border-t border-white/5">
+                    <div class="w-10 h-10 rounded-full bg-brand-gold/10 flex items-center justify-center font-bold text-brand-gold text-sm">
+                        KK
+                    </div>
+                    <div>
+                        <h5 class="text-sm font-bold text-slate-100">K. Kishore Rajan</h5>
+                        <p class="text-[10px] text-slate-400">Founder, Kishore Apparel</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="bg-brand-dark border border-white/5 rounded-2xl p-6 sm:p-8 space-y-6 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div class="flex gap-1 text-brand-gold text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-slate-300 leading-relaxed font-light italic">
+                        "Quick delivery, outstanding quality and perfect communication. I needed customized visiting cards and pamphlets on a tight timeline. Solved everything within 2 days."
+                    </p>
+                </div>
+                <div class="flex items-center gap-3.5 pt-4 border-t border-white/5">
+                    <div class="w-10 h-10 rounded-full bg-brand-gold/10 flex items-center justify-center font-bold text-brand-gold text-sm">
+                        NK
+                    </div>
+                    <div>
+                        <h5 class="text-sm font-bold text-slate-100">Nithiyavathi K.</h5>
+                        <p class="text-[10px] text-slate-400">Marketing Head, Organic Bites</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Brand Intake / Contact Section -->
+    <section id="contact" class="py-20 bg-brand-dark/40 border-t border-white/5 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
+            
+            <!-- Left Info column -->
+            <div class="lg:col-span-5 flex flex-col justify-between space-y-8">
+                <div class="space-y-4">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold bg-brand-gold/10 px-3.5 py-1.5 rounded-full">Corporate Intake Portal</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">Let's Discuss Your Project</h2>
+                    <p class="text-sm sm:text-base text-slate-300 leading-relaxed font-light">
+                        Ready to establish your modern brand presence? Submit your project query, call us, or tap the WhatsApp button to get connected with KKR Designs instantly.
+                    </p>
+                </div>
+
+                <!-- Live contact nodes directly linked to user verified coordinates -->
+                <div class="space-y-4">
+                    <!-- GMB Verified Business Location Card -->
+                    <a href="https://maps.app.goo.gl/aiandujxbwDMgwrt6" target="_blank" class="flex items-center gap-4 bg-brand-deep border border-brand-gold hover:border-yellow-400 p-4 rounded-xl transition-all block relative overflow-hidden group">
+                        <div class="absolute inset-0 bg-brand-gold/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="w-10 h-10 rounded-lg bg-brand-gold/20 flex items-center justify-center text-brand-gold text-lg"><i class="fa-brands fa-google text-glow"></i></div>
+                        <div>
+                            <p class="text-[10px] uppercase text-brand-gold font-bold tracking-widest flex items-center gap-1">
+                                <span>Verified GMB Profile</span>
+                                <span class="bg-brand-gold text-brand-deep text-[8px] px-1.5 py-0.2 rounded-full font-black">5.0 ★</span>
+                            </p>
+                            <p class="text-xs sm:text-sm text-slate-100 font-bold">KKR Designs - Arcot Map Directions <i class="fa-solid fa-up-right-from-square text-[9px] text-brand-gold ml-1"></i></p>
+                        </div>
+                    </a>
+
+                    <!-- WhatsApp Node -->
+                    <a href="https://wa.me/917397559177" target="_blank" class="flex items-center gap-4 bg-brand-deep border border-brand-gold/20 p-4 rounded-xl hover:border-brand-gold transition-all block">
+                        <div class="w-10 h-10 rounded-lg bg-emerald-500/20 flex items-center justify-center text-emerald-400 text-lg"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div>
+                            <p class="text-[10px] uppercase text-slate-400 font-bold tracking-widest">Tap to WhatsApp chat</p>
+                            <p class="text-xs sm:text-sm text-slate-100 font-bold">+91 73975 59177</p>
+                        </div>
+                    </a>
+
+                    <!-- Email Node -->
+                    <a href="mailto:kishorerajan.kkrdesigner@gmail.com" class="flex items-center gap-4 bg-brand-deep border border-brand-gold/20 p-4 rounded-xl hover:border-brand-gold transition-all block">
+                        <div class="w-10 h-10 rounded-lg bg-brand-gold/10 flex items-center justify-center text-brand-gold"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <p class="text-[10px] uppercase text-slate-400 font-bold tracking-widest">Send Email directly</p>
+                            <p class="text-xs sm:text-sm text-slate-100 font-bold">kishorerajan.kkrdesigner@gmail.com</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Footer social links -->
+                <div class="flex gap-3 pt-4 justify-center lg:justify-start">
+                    <a href="https://maps.app.goo.gl/aiandujxbwDMgwrt6" target="_blank" class="w-10 h-10 rounded-xl bg-brand-deep border border-brand-gold flex items-center justify-center text-brand-gold hover:bg-brand-gold hover:text-brand-deep transition-all shadow-lg" title="GMB Business Location"><i class="fa-brands fa-google"></i></a>
+                    <a href="https://wa.me/917397559177" target="_blank" class="w-10 h-10 rounded-xl bg-brand-deep border border-white/10 flex items-center justify-center text-slate-300 hover:bg-brand-gold hover:text-brand-deep transition-all"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="mailto:kishorerajan.kkrdesigner@gmail.com" class="w-10 h-10 rounded-xl bg-brand-deep border border-white/10 flex items-center justify-center text-slate-300 hover:bg-brand-gold hover:text-brand-deep transition-all"><i class="fa-regular fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <!-- Right Interactive Form Block -->
+            <div class="lg:col-span-7 bg-brand-deep border border-brand-gold/30 rounded-3xl p-6 sm:p-10 shadow-2xl relative z-10">
+                <form id="brandForm" onsubmit="handleInquirySubmit(event)" class="space-y-6">
+                    <div class="flex justify-between items-center pb-3 border-b border-white/5">
+                        <h3 class="text-lg font-bold text-slate-100">Project Inquiry Form</h3>
+                        <span class="text-[10px] font-bold text-brand-gold uppercase tracking-wider bg-brand-gold/10 px-2.5 py-1 rounded">PROMO ACTIVE</span>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="space-y-2">
+                            <label class="block text-xs font-bold text-slate-300 uppercase">Your Name</label>
+                            <input type="text" id="formName" required placeholder="John Doe" class="w-full bg-brand-dark border border-white/10 rounded-xl px-4 py-3 text-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-gold transition-all text-sm">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="block text-xs font-bold text-slate-300 uppercase">WhatsApp Mobile No.</label>
+                            <input type="tel" id="formPhone" required placeholder="+91 73975 59177" class="w-full bg-brand-dark border border-white/10 rounded-xl px-4 py-3 text-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-gold transition-all text-sm">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="space-y-2">
+                            <label class="block text-xs font-bold text-slate-300 uppercase">Select Service</label>
+                            <select id="formIndustry" class="w-full bg-brand-dark border border-white/10 rounded-xl px-4 py-3 text-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-gold transition-all text-sm">
+                                <option value="ai_poster_video">AI Poster & Video Ads (₹199)</option>
+                                <option value="logo">Logo Design (₹199)</option>
+                                <option value="visiting_card">Visiting Card Design (₹199)</option>
+                                <option value="pamphlet">Pamphlet Design (₹199)</option>
+                                <option value="poster">Poster Design (₹199)</option>
+                                <option value="social">Social Media Post Design (₹199)</option>
+                            </select>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="block text-xs font-bold text-slate-300 uppercase">Project Timeline</label>
+                            <select id="formBudget" class="w-full bg-brand-dark border border-white/10 rounded-xl px-4 py-3 text-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-gold transition-all text-sm">
+                                <option value="standard">Standard execution (3-4 Days)</option>
+                                <option value="express">Express Priority (24-48 Hours)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="block text-xs font-bold text-slate-300 uppercase">Project Custom details</label>
+                        <textarea id="formMessage" required rows="4" placeholder="Describe layout preferences, specific business tagline/address, or sports meet details..." class="w-full bg-brand-dark border border-white/10 rounded-xl px-4 py-3 text-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-gold transition-all text-sm resize-none"></textarea>
+                    </div>
+
+                    <!-- Instant dual triggers -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <button type="button" onclick="submitToWhatsApp()" class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-xs font-bold text-white uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>Inquire on WhatsApp</span>
+                        </button>
+                        <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-gold hover:bg-yellow-500 text-xs font-bold text-brand-deep uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+                            <i class="fa-regular fa-paper-plane text-base"></i>
+                            <span>Send Email Brief</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-brand-deep border-t border-white/5 py-12 px-4 sm:px-6 lg:px-8 relative overflow-hidden z-10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8 relative z-10">
+            
+            <div class="flex items-center gap-3.5">
+                <!-- Verified Logo Frame -->
+                <div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center shadow-lg overflow-hidden border border-white/10">
+                    <img src="485045938_1689044288353961_4991300881309680567_n.jpg" alt="KKR Designs Official Logo" class="w-full h-full object-cover">
+                </div>
+                <div class="text-left">
+                    <p class="font-display font-black text-sm tracking-widest text-slate-100">KKR DESIGNS</p>
+                    <p class="text-[9px] text-slate-400 tracking-wider">Premium graphics • Arcot, Tamil Nadu</p>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-6 text-xs text-slate-400">
+                <a href="#services" class="hover:text-brand-gold transition-colors">Services</a>
+                <a href="#customizer" class="hover:text-brand-gold transition-colors">Sandbox</a>
+                <a href="#portfolio" class="hover:text-brand-gold transition-colors">Works</a>
+                <a href="https://maps.app.goo.gl/aiandujxbwDMgwrt6" target="_blank" class="hover:text-brand-gold transition-colors"><i class="fa-brands fa-google text-brand-gold text-[10px] mr-1"></i> GMB Profile</a>
+            </div>
+
+            <p class="text-xs text-slate-500 font-light text-center md:text-right">
+                &copy; 2026 KKR Designs. All rights reserved.<br>
+                Official Portfolio: <a href="http://kkrdesigns.infinityfreeapp.com" target="_blank" class="text-brand-gold underline hover:text-white">kkrdesigns.infinityfreeapp.com</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Interactive Art Inspection Modal (Custom Dialog Box displaying the real flyer) -->
+    <div id="artModal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-brand-deep/90 backdrop-blur-md transition-all duration-300">
+        <div class="bg-brand-dark border border-brand-gold/30 rounded-3xl max-w-xl w-full p-6 sm:p-8 space-y-6 relative shadow-2xl scale-95 opacity-0 transition-all duration-300 transform" id="artModalBox">
+            
+            <!-- Close Button -->
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white transition-colors w-8 h-8 rounded-full bg-white/5 flex items-center justify-center z-20">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <!-- Modal Header -->
+            <div class="space-y-1">
+                <span id="modalBadge" class="text-[10px] font-bold uppercase tracking-widest text-brand-gold bg-brand-gold/10 px-2 py-0.5 rounded">Category</span>
+                <h3 id="modalTitle" class="font-display font-extrabold text-xl sm:text-2xl text-white">Project Title</h3>
+            </div>
+
+            <!-- Project high quality graphic container -->
+            <div class="w-full aspect-[1/1] rounded-xl bg-brand-deep border border-brand-gold/20 flex items-center justify-center overflow-hidden relative shadow-inner">
+                <img id="modalImg" src="" alt="KKR designs high fidelity artwork" class="w-full h-full object-contain">
+            </div>
+
+            <!-- Content Description -->
+            <p id="modalDesc" class="text-xs sm:text-sm text-slate-300 leading-relaxed font-light">
+                Description goes here.
+            </p>
+
+            <!-- Metadata & Quick Hire -->
+            <div class="flex items-center justify-between pt-4 border-t border-white/5">
+                <div>
+                    <span class="text-[9px] uppercase text-slate-400 block font-semibold tracking-wider">Starting Promotional Rate</span>
+                    <span id="modalPrice" class="text-lg font-bold text-brand-gold">₹199</span>
+                </div>
+                <button onclick="hireSimilarProject()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-brand-gold to-yellow-500 text-xs font-bold text-brand-deep shadow-lg hover:scale-105 transition-all">
+                    Inquire Similar Concept
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast System -->
+    <div id="toast" class="fixed bottom-6 right-6 z-[120] transform translate-y-24 opacity-0 transition-all duration-300 bg-brand-dark border border-brand-gold rounded-2xl p-4 shadow-2xl flex items-center gap-3.5 max-w-sm pointer-events-none">
+        <div class="w-8 h-8 rounded-xl bg-brand-teal text-brand-gold flex items-center justify-center text-sm" id="toastIcon">
+            <i class="fa-solid fa-circle-info"></i>
+        </div>
+        <div>
+            <p class="text-xs font-bold text-white" id="toastTitle">Notification</p>
+            <p class="text-[10px] text-slate-400" id="toastMessage">Done successfully</p>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript Engine -->
+    <script>
+        // --- Extraordinarily Upgraded High-Tech Particle & Generative Flow Field Canvas ---
+        const canvas = document.getElementById('techCanvas');
+        const ctx = canvas.getContext('2d');
+        
+        let flowLines = [];
+        const maxFlowLines = 45; // Balanced density count for silky 60FPS fluid loops
+        let ripples = [];
+        let mouse = { x: null, y: null, targetX: null, targetY: null, radius: 180 };
+
+        // Real-time telemetry items spawned on click/taps
+        const cyberTelemetryLogs = [
+            "AI_RENDER: INITIALIZED",
+            "SECURED_CONN: ESTABLISHED",
+            "PROMO_RATE: ₹199 VALID",
+            "SYS_LOC: TAMIL_NADU_ARCOT",
+            "300_DPI_CMYK: READY",
+            "KKR_DESIGNS: ONLINE",
+            "GRID_STRUCT: SECURED"
+        ];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            initFlowLines();
+        }
+
+        // Generative Flow Field Streamer Path Class (Subtle glowing silk threads)
+        class FlowLine {
+            constructor() {
+                this.reset();
+            }
+
+            reset() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.history = [];
+                this.maxLength = Math.floor(Math.random() * 20) + 15; // length of glowing tail
+                this.speed = Math.random() * 1.6 + 0.8;
+                // Choose between KKR Teal or KKR Premium Gold
+                this.color = Math.random() > 0.6 ? 'rgba(20, 184, 166, ' : 'rgba(234, 179, 8, '; 
+                this.baseAlpha = Math.random() * 0.25 + 0.15;
+                this.angle = Math.random() * Math.PI * 2;
+            }
+
+            update(time) {
+                // Save current coordinates to path history
+                this.history.push({ x: this.x, y: this.y });
+                if (this.history.length > this.maxLength) {
+                    this.history.shift();
+                }
+
+                // Generative force direction math using smooth trig equations (Simulating flow currents)
+                let flowAngle = Math.sin(this.x * 0.004 + time * 0.0003) * Math.cos(this.y * 0.004 + time * 0.0003) * Math.PI * 2;
+
+                // Gravitational drag toward mouse
+                if (mouse.x !== null && mouse.y !== null) {
+                    let dx = mouse.x - this.x;
+                    let dy = mouse.y - this.y;
+                    let distance = Math.hypot(dx, dy);
+
+                    if (distance < mouse.radius) {
+                        let force = (mouse.radius - distance) / mouse.radius;
+                        let angleToMouse = Math.atan2(dy, dx);
+                        // Bend lines smoothly to spiral around the user's touch/cursor point
+                        flowAngle += (angleToMouse + Math.PI / 2) * force * 2.2;
+                    }
+                }
+
+                // Interpolate angle transitions smoothly
+                this.angle += (flowAngle - this.angle) * 0.12;
+
+                this.x += Math.cos(this.angle) * this.speed;
+                this.y += Math.sin(this.angle) * this.speed;
+
+                // Out of screen bounds resets
+                if (this.x < -50 || this.x > canvas.width + 50 || this.y < -50 || this.y > canvas.height + 50) {
+                    this.reset();
+                }
+            }
+
+            draw() {
+                if (this.history.length < 2) return;
+                ctx.beginPath();
+                ctx.moveTo(this.history[0].x, this.history[0].y);
+                for (let i = 1; i < this.history.length; i++) {
+                    ctx.lineTo(this.history[i].x, this.history[i].y);
+                }
+                ctx.strokeStyle = this.color + this.baseAlpha + ')';
+                ctx.lineWidth = 1.0;
+                ctx.lineCap = 'round';
+                ctx.lineJoin = 'round';
+                ctx.stroke();
+            }
+        }
+
+        function initFlowLines() {
+            flowLines = [];
+            for (let i = 0; i < maxFlowLines; i++) {
+                flowLines.push(new FlowLine());
+            }
+        }
+
+        // Render live sonar digital ripple waves on click / tap
+        function handleRipples() {
+            for (let i = ripples.length - 1; i >= 0; i--) {
+                const r = ripples[i];
+                r.radius += r.velocity;
+                r.opacity -= 0.015;
+
+                if (r.opacity <= 0) {
+                    ripples.splice(i, 1);
+                    continue;
+                }
+
+                // Wave outline
+                ctx.save();
+                ctx.globalAlpha = r.opacity;
+                ctx.strokeStyle = '#14b8a6';
+                ctx.lineWidth = 0.8;
+                ctx.beginPath();
+                ctx.arc(r.x, r.y, r.radius, 0, Math.PI * 2);
+                ctx.stroke();
+
+                // Draw technical coordinate crosshair ring
+                ctx.strokeStyle = 'rgba(234, 179, 8, 0.4)';
+                ctx.beginPath();
+                ctx.arc(r.x, r.y, r.radius * 0.6, 0, Math.PI * 2);
+                ctx.stroke();
+
+                // Draw animated digital log labels on ripple point
+                ctx.fillStyle = '#eab308';
+                ctx.font = '9px monospace';
+                ctx.fillText(`[ ${r.logText} ]`, r.x + r.radius + 8, r.y - 4);
+                ctx.fillStyle = 'rgba(255, 255, 255, 0.8)';
+                ctx.fillText(`X:${Math.round(r.x)} Y:${Math.round(r.y)}`, r.x + r.radius + 8, r.y + 6);
+                
+                // Cross lines inside ripple
+                ctx.strokeStyle = 'rgba(20, 184, 166, 0.15)';
+                ctx.beginPath();
+                ctx.moveTo(r.x - r.radius, r.y); ctx.lineTo(r.x + r.radius, r.y);
+                ctx.moveTo(r.x, r.y - r.radius); ctx.lineTo(r.x, r.y + r.radius);
+                ctx.stroke();
+
+                ctx.restore();
+            }
+        }
+
+        // Frame update loop
+        function animateParticles(timestamp) {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            // Interpolate mouse coordinates smoothly for inertia trails
+            if (mouse.targetX !== null && mouse.targetY !== null) {
+                if (mouse.x === null) {
+                    mouse.x = mouse.targetX;
+                    mouse.y = mouse.targetY;
+                } else {
+                    mouse.x += (mouse.targetX - mouse.x) * 0.12;
+                    mouse.y += (mouse.targetY - mouse.y) * 0.12;
+                }
+            }
+
+            // Draw current active flow paths
+            for (let f of flowLines) {
+                f.update(timestamp);
+                f.draw();
+            }
+
+            handleRipples();
+            requestAnimationFrame(animateParticles);
+        }
+
+        // Interactive mouse & click listener bounds
+        window.addEventListener('mousemove', (e) => {
+            mouse.targetX = e.clientX;
+            mouse.targetY = e.clientY;
+        });
+
+        window.addEventListener('mouseout', () => {
+            mouse.targetX = null;
+            mouse.targetY = null;
+            mouse.x = null;
+            mouse.y = null;
+        });
+
+        // Trigger gorgeous tech telemetry ripples on desktop clicks / mobile taps
+        window.addEventListener('mousedown', (e) => {
+            // Guard to make sure we don't trigger ripple when clicking interactive elements
+            if (e.target.closest('button') || e.target.closest('input') || e.target.closest('select') || e.target.closest('textarea') || e.target.closest('a')) {
+                return;
+            }
+            ripples.push({
+                x: e.clientX,
+                y: e.clientY,
+                radius: 1,
+                maxRadius: 180,
+                velocity: 2.2,
+                opacity: 1.0,
+                logText: cyberTelemetryLogs[Math.floor(Math.random() * cyberTelemetryLogs.length)]
+            });
+        });
+
+        // Mobile touch moves mapped to tech particle paths
+        window.addEventListener('touchmove', (e) => {
+            if (e.touches.length > 0) {
+                mouse.targetX = e.touches[0].clientX;
+                mouse.targetY = e.touches[0].clientY;
+            }
+        });
+
+        window.addEventListener('touchstart', (e) => {
+            if (e.target.closest('button') || e.target.closest('input') || e.target.closest('select') || e.target.closest('textarea') || e.target.closest('a')) {
+                return;
+            }
+            if (e.touches.length > 0) {
+                ripples.push({
+                    x: e.touches[0].clientX,
+                    y: e.touches[0].clientY,
+                    radius: 1,
+                    maxRadius: 140,
+                    velocity: 2.5,
+                    opacity: 1.0,
+                    logText: cyberTelemetryLogs[Math.floor(Math.random() * cyberTelemetryLogs.length)]
+                });
+            }
+        });
+
+        window.addEventListener('touchend', () => {
+            mouse.targetX = null;
+            mouse.targetY = null;
+            mouse.x = null;
+            mouse.y = null;
+        });
+
+        window.addEventListener('resize', resizeCanvas);
+
+
+        // --- Custom Theme settings for live card mockup customizer ---
+        const sandboxThemes = {
+            petrol: {
+                bg: 'bg-gradient-to-br from-brand-teal to-[#01090a] border border-brand-gold/30',
+                text: 'text-white',
+                tag: 'text-brand-gold',
+                accent1: 'bg-brand-gold/10',
+                accent2: 'bg-brand-tealLight/20',
+                logoBg: 'bg-white/5 border-white/10 text-brand-gold'
+            },
+            royal: {
+                bg: 'bg-gradient-to-br from-[#0c182c] to-[#040810] border border-amber-500/30',
+                text: 'text-amber-300',
+                tag: 'text-slate-100',
+                accent1: 'bg-amber-500/10',
+                accent2: 'bg-slate-300/10',
+                logoBg: 'bg-amber-500/10 border-amber-500/30 text-amber-300'
+            },
+            neon: {
+                bg: 'bg-gradient-to-br from-teal-950 to-[#040f0c] border border-cyan-400/30',
+                text: 'text-cyan-400',
+                tag: 'text-emerald-400',
+                accent1: 'bg-cyan-500/10',
+                accent2: 'bg-emerald-500/10',
+                logoBg: 'bg-cyan-500/20 border-cyan-400/30 text-cyan-300'
+            },
+            premium: {
+                bg: 'bg-gradient-to-br from-neutral-900 to-black border border-white/20',
+                text: 'text-white',
+                tag: 'text-slate-400',
+                accent1: 'bg-white/5',
+                accent2: 'bg-neutral-800/20',
+                logoBg: 'bg-white/10 border-white/20 text-white'
+            }
+        };
+
+        let currentThemeKey = 'petrol';
+        let currentIconKey = 'award';
+
+        // Set live customization colors
+        function setTheme(themeKey) {
+            currentThemeKey = themeKey;
+            
+            // Highlight selected theme button
+            const buttons = document.querySelectorAll('.theme-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('border-brand-gold', 'bg-brand-teal/20', 'text-white');
+                btn.classList.add('border-white/5', 'bg-slate-950/40', 'text-slate-300');
+            });
+            event.currentTarget.classList.add('border-brand-gold', 'bg-brand-teal/20', 'text-white');
+            event.currentTarget.classList.remove('border-white/5', 'bg-slate-950/40', 'text-slate-300');
+
+            updateLiveCard();
+        }
+
+        // Set live customization logo icon
+        function setSandboxIcon(iconKey) {
+            currentIconKey = iconKey;
+
+            const buttons = document.querySelectorAll('.icon-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('border-brand-gold', 'bg-brand-teal/20', 'text-white');
+                btn.classList.add('border-white/5', 'bg-slate-950/40', 'text-slate-300');
+            });
+            event.currentTarget.classList.add('border-brand-gold', 'bg-brand-teal/20', 'text-white');
+            event.currentTarget.classList.remove('border-white/5', 'bg-slate-950/40', 'text-slate-300');
+
+            updateLiveCard();
+        }
+
+        // Apply changes from inputs dynamically to visual card
+        function updateLiveCard() {
+            const card = document.getElementById('designCard');
+            const cardTitle = document.getElementById('cardTitle');
+            const cardTagline = document.getElementById('cardTagline');
+            const cardContactText = document.getElementById('cardContactText');
+            const cardLogoBox = document.getElementById('cardLogoBox');
+            const cardLogoIcon = document.getElementById('cardLogoIcon');
+            const cardBlurAccent1 = document.getElementById('cardBlurAccent1');
+            const cardBlurAccent2 = document.getElementById('cardBlurAccent2');
+
+            // Fetch inputs
+            const inputName = document.getElementById('custName').value || 'Business Name';
+            const inputTagline = document.getElementById('custTagline').value || 'Tagline/Slogan';
+            const inputContact = document.getElementById('custContact').value || 'Contact Details';
+
+            // Get selected style configs
+            const config = sandboxThemes[currentThemeKey];
+
+            // Reset and apply Card class
+            card.className = "w-full max-w-[450px] aspect-[1.75/1] rounded-2xl shadow-2xl p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden transition-all duration-300 " + config.bg;
+            
+            // Set Text values
+            cardTitle.innerText = inputName;
+            cardTagline.innerText = inputTagline;
+            cardContactText.innerText = inputContact;
+
+            // Colors
+            cardTitle.className = "font-display font-extrabold text-sm sm:text-base tracking-wide uppercase leading-none " + config.text;
+            cardTagline.className = "text-[9px] uppercase tracking-widest font-semibold block mt-1 " + config.tag;
+
+            // Logo classes
+            cardLogoBox.className = "w-10 h-10 rounded-xl flex items-center justify-center text-lg transition-transform " + config.logoBg;
+            
+            // Apply logo icon
+            cardLogoIcon.className = "fa-solid fa-" + currentIconKey;
+
+            // Blurs
+            cardBlurAccent1.className = "absolute -right-12 -bottom-12 w-32 h-32 rounded-full blur-2xl " + config.accent1;
+            cardBlurAccent2.className = "absolute -left-12 -top-12 w-32 h-32 rounded-full blur-2xl " + config.accent2;
+        }
+
+        // Attach event listeners for real-time text input rendering
+        document.getElementById('custName').addEventListener('input', updateLiveCard);
+        document.getElementById('custTagline').addEventListener('input', updateLiveCard);
+        document.getElementById('custContact').addEventListener('input', updateLiveCard);
+
+        // Pricing calculation formulas with ₹199 promo rate
+        function calcBudget() {
+            let baseSum = 0;
+            if (document.getElementById('estLogo').checked) baseSum += 199;
+            if (document.getElementById('estCard').checked) baseSum += 199;
+            if (document.getElementById('estPoster').checked) baseSum += 199;
+            if (document.getElementById('estAIVideo').checked) baseSum += 199; // Updated calculation with new AI Poster & Video service
+
+            const rounds = parseInt(document.getElementById('estIterations').value);
+            document.getElementById('iterValue').innerText = rounds + " Rounds";
+
+            // Iteration scale multiplier
+            let multiplier = 1.0;
+            if (rounds <= 2) multiplier = 0.9;
+            else if (rounds === 3) multiplier = 1.0;
+            else if (rounds === 4) multiplier = 1.15;
+            else if (rounds === 5) multiplier = 1.3;
+
+            let additionalFee = 0;
+            const timeline = document.getElementById('estTimeline').value;
+            if (timeline === 'express') {
+                additionalFee = 100;
+            }
+
+            // Final sum calculation
+            const finalEstimate = Math.round((baseSum * multiplier) + additionalFee);
+            document.getElementById('totalEstimate').innerText = "₹" + finalEstimate.toLocaleString('en-IN');
+        }
+
+        // Toast trigger helper
+        function showToast(title, msg, type = 'success') {
+            const toast = document.getElementById('toast');
+            const tTitle = document.getElementById('toastTitle');
+            const tMsg = document.getElementById('toastMessage');
+            const tIcon = document.getElementById('toastIcon');
+
+            tTitle.innerText = title;
+            tMsg.innerText = msg;
+
+            if (type === 'success') {
+                tIcon.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>`;
+                toast.classList.add('border-brand-gold');
+            } else {
+                tIcon.innerHTML = `<i class="fa-solid fa-triangle-exclamation text-yellow-500 text-lg"></i>`;
+                toast.classList.remove('border-brand-gold');
+                toast.classList.add('border-red-500');
+            }
+
+            // Animate In
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 4500);
+        }
+
+        // Lock concept logic (Customizer Sandbox CTA)
+        function requestThisDesign() {
+            const finalName = document.getElementById('custName').value;
+            // Preset proposal message
+            document.getElementById('formMessage').value = `I generated a layout concept named "${finalName}" using your live sandbox in "${currentThemeKey}" style and using the "${currentIconKey}" icon. I would love to implement this for my business. Let's schedule a draft discussion!`;
+            
+            // Smoothly navigate to project form
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            showToast("Design Registered", "The layout parameters were imported inside the form below!", "success");
+        }
+
+        // Inquiry quote bridge
+        function bookWithEstimate() {
+            const total = document.getElementById('totalEstimate').innerText;
+            const messageField = document.getElementById('formMessage');
+
+            // Generate structured text
+            messageField.value = `I am inquiring about a custom design package. The calculated pricing estimate is ${total} containing standard delivery guidelines. Please send finalized contract details.`;
+            
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            showToast("Pricing Synced", "Estimated pricing of " + total + " has been imported into the project details box.", "success");
+        }
+
+        // Portfolio filtering state (Optimized for your new Categories)
+        function filterPortfolio(category) {
+            const items = document.querySelectorAll('.portfolio-item');
+            const filterBtns = document.querySelectorAll('.port-filter-btn');
+
+            // Update active state of buttons
+            filterBtns.forEach(btn => {
+                btn.className = "port-filter-btn px-4 py-2 rounded-full border border-white/5 bg-brand-dark text-xs font-semibold text-slate-300 hover:border-white/20 transition-all";
+            });
+
+            event.currentTarget.className = "port-filter-btn px-4 py-2 rounded-full border border-brand-gold bg-brand-gold/10 text-xs font-semibold text-white transition-all";
+
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Custom dialog modal actions displaying the real flyer
+        function openModal(title, category, desc, imgFilename) {
+            const modal = document.getElementById('artModal');
+            const box = document.getElementById('artModalBox');
+            const modalImg = document.getElementById('modalImg');
+            
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalBadge').innerText = category.toUpperCase();
+            document.getElementById('modalDesc').innerText = desc;
+            
+            // Assign corresponding visual mockup filename
+            modalImg.src = imgFilename;
+
+            // Show container
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            // Trigger animation frame for transition
+            setTimeout(() => {
+                box.classList.remove('scale-95', 'opacity-0');
+                box.classList.add('scale-100', 'opacity-100');
+            }, 50);
+        }
+
+        // Close modal
+        function closeModal() {
+            const modal = document.getElementById('artModal');
+            const box = document.getElementById('artModalBox');
+
+            box.classList.remove('scale-100', 'opacity-100');
+            box.classList.add('scale-95', 'opacity-0');
+
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }, 300);
+        }
+
+        // Direct booking modal connection
+        document.addEventListener('keydown', (e) => {
+            if(e.key === "Escape") closeModal();
+        });
+
+        function hireSimilarProject() {
+            const title = document.getElementById('modalTitle').innerText;
+            
+            document.getElementById('formMessage').value = `I am interested in ordering a customized format of "${title}" shown inside your artwork portfolio. Let's schedule a draft consultation.`;
+            
+            closeModal();
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            showToast("Design Concept Registered", "Your chosen design context has been copied below.", "success");
+        }
+
+        // Submit form directly to WhatsApp with prefilled text
+        function submitToWhatsApp() {
+            const name = document.getElementById('formName').value || 'Valued Client';
+            const phone = document.getElementById('formPhone').value || 'None';
+            const service = document.getElementById('formIndustry').value;
+            const timeline = document.getElementById('formBudget').value;
+            const message = document.getElementById('formMessage').value || '';
+
+            if(!document.getElementById('formName').value) {
+                showToast("Name Required", "Please fill out your name to launch WhatsApp inquiry.", "error");
+                return;
+            }
+
+            const text = `Hi KKR Designs! My name is ${name}. I would like to inquire about:
+- Service: ${service.toUpperCase()}
+- Phone: ${phone}
+- Timeline Option: ${timeline}
+- Custom Details: ${message}`;
+
+            const url = `https://wa.me/917397559177?text=${encodeURIComponent(text)}`;
+            window.open(url, '_blank');
+            showToast("Opening WhatsApp", "Routing your project parameters to WhatsApp Chat...", "success");
+        }
+
+        // Mobile drawer control toggles
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenuDrawer = document.getElementById('mobileMenuDrawer');
+        const navBar1 = document.getElementById('navBar1');
+        const navBar2 = document.getElementById('navBar2');
+        const navBar3 = document.getElementById('navBar3');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isOpen = !mobileMenuDrawer.classList.contains('hidden');
+
+            if (isOpen) {
+                // Close Drawer
+                mobileMenuDrawer.classList.add('hidden');
+                navBar1.classList.remove('rotate-45', 'translate-y-2');
+                navBar2.classList.remove('opacity-0');
+                navBar3.classList.remove('-rotate-45', '-translate-y-2');
+            } else {
+                // Open Drawer
+                mobileMenuDrawer.classList.remove('hidden');
+                navBar1.classList.add('rotate-45', 'translate-y-2');
+                navBar2.classList.add('opacity-0');
+                navBar3.classList.add('-rotate-45', '-translate-y-2');
+            }
+        });
+
+        // Close mobile drawer when link is tapped
+        const navLinks = document.querySelectorAll('.mobile-nav-link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenuDrawer.classList.add('hidden');
+                navBar1.classList.remove('rotate-45', 'translate-y-2');
+                navBar2.classList.remove('opacity-0');
+                navBar3.classList.remove('-rotate-45', '-translate-y-2');
+            });
+        });
+
+        // Form Submission Feedback
+        function handleInquirySubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('formName').value;
+            const phone = document.getElementById('formPhone').value;
+            const service = document.getElementById('formIndustry').value;
+            const message = document.getElementById('formMessage').value;
+
+            // Generate direct mail integration
+            const mailtoUrl = `mailto:kishorerajan.kkrdesigner@gmail.com?subject=New KKR Designs Project Brief - ${name}&body=Hi KKR Designs,%0D%0A%0D%0AMy name is ${name}.%0D%0A%0D%0AI want to get started on ${service}.%0D%0AWhatsApp Contact: ${phone}%0D%0A%0D%0ADescription:%0D%0A${message}`;
+            
+            // Redirect to Mail client
+            window.location.href = mailtoUrl;
+
+            // Create styled toast without native alerting systems
+            showToast("Email Draft Ready", `Thank you, ${name}! Your email client has been launched with your design proposal body pre-composed.`, "success");
+
+            // Reset Form fields
+            document.getElementById('brandForm').reset();
+        }
+
+        // On window load trigger standard configurations
+        window.onload = function() {
+            resizeCanvas();
+            animateParticles(0);
+            updateLiveCard();
+            calcBudget();
+        };
+    </script>
+</body>
+</html>
